@@ -3,6 +3,7 @@
 ## Notes: Every class's buffs in one addon: the same modules as Nullgate's class addons, sharing their settings.
 ## Author: Nullgate Studios
 ## Version: 1.0.0-beta.1
+## X-Curse-Project-ID: 1836093
 ## IconTexture: Interface\Icons\Spell_Holy_WordFortitude
 ## SavedVariablesPerCharacter: NullgatesBuffsDB, NullgatesBlessingsDB
 ## OptionalDeps: NullgatesAddonConfig-Forever, NullgatesBlessings-Forever
