@@ -1,6 +1,6 @@
 # Nullgate's Buffs - Forever
 
-> **Status: beta** (1.0.0-beta.2, paladin and priest modules). See [CHANGELOG.md](CHANGELOG.md).
+> **Status: beta** (1.0.0-beta.4, paladin, priest and warlock modules). See [CHANGELOG.md](CHANGELOG.md).
 
 **Nullgate's Buffs** is every Nullgate class buff addon in one download for **World of Warcraft: Forever**. Each class module is the class addon itself, copied in, so it does exactly what the class addon does and shares its settings.
 
@@ -8,6 +8,7 @@
 | :--- | :--- | :--- |
 | Paladin | `Modules/Paladin` | [Nullgate's Blessings](https://github.com/nullgatestudios/NullgatesBlessings-Forever) |
 | Priest | `Modules/Priest` | [Nullgate's Fortitude](https://github.com/nullgatestudios/NullgatesFortitude-Forever) |
+| Warlock | `Modules/Warlock` | [Nullgate's Armors](https://github.com/nullgatestudios/NullgatesArmors-Forever) |
 
 ## How It Works
 

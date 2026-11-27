@@ -39,8 +39,8 @@ end
 -- Loads the addon fresh. class: the player's class; loaded: [addon] = true for class addons already loaded.
 local function Login(class, loaded, saved)
     frames, printed = {}, {}
-    SlashCmdList, SLASH_NULLGATESBUFFS1, SLASH_NULLGATESBLESSINGS1, SLASH_NULLGATESFORTITUDE1 = {}, nil, nil, nil
-    NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB = nil, nil, nil
+    SlashCmdList, SLASH_NULLGATESBUFFS1, SLASH_NULLGATESBLESSINGS1, SLASH_NULLGATESFORTITUDE1, SLASH_NULLGATESARMORS1 = {}, nil, nil, nil, nil
+    NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB, NullgatesArmorsDB = nil, nil, nil, nil
     CreateFrame = NewFrame
     UIParent = NewFrame("Frame", "UIParent")
     print = function(text) printed[#printed + 1] = tostring(text) end
@@ -121,6 +121,9 @@ OK(ns.Hub.Space("priest").Engine ~= nil and SLASH_NULLGATESFORTITUDE1 == "/nfort
     "with Fortitude's engine and its /nfort command, and no /nbless")
 ns = Login("PRIEST", { ["NullgatesFortitude-Forever"] = true }, {})
 OK(ns.Hub.state.priest == "standalone" and SLASH_NULLGATESFORTITUDE1 == nil, "Fortitude loaded on its own: the module stays off")
+ns = Login("WARLOCK", {}, {})
+OK(ns.Hub.state.warlock == "active" and ns.Hub.Space("warlock").Engine ~= nil and SLASH_NULLGATESARMORS1 == "/narmor",
+    "a warlock: the Armors module runs with its /narmor command")
 ns = Login("PALADIN", {}, { buffsBlessings = { locked = true, savedAt = 50 } })
 
 -- --- /nbuffs check and logout -------------------------------------------------------------
