@@ -103,6 +103,17 @@ OK(NullgatesBlessingsDB and NullgatesBlessingsDB.locked == true, "and the settin
 SlashCmdList.NULLGATESBUFFS("")
 OK(printed[#printed]:find("running inside Nullgate's Buffs", 1, true) ~= nil, "/nbuffs says the module runs here")
 
+-- --- Key bindings: Buffs' own names for the same buttons (no clash with Blessings' Bindings.xml) ----
+local bindings = assert(io.open(root .. "Bindings.xml", "r")):read("*a")
+OK(not bindings:find(":LeftButton", 1, true) and bindings:find('name="CLICK NullgatesBlessingsTopUp:MiddleButton" header="NULLGATESBUFFS"', 1, true),
+    "Buffs declares its own binding names, not Blessings' (the game warns about bindings loaded twice)")
+_G["BINDING_NAME_CLICK NullgatesBlessingsTopUp:LeftButton"] = "Top Up your blessings"
+for _, f in ipairs(frames) do
+    if f.events.PLAYER_LOGIN and f.scripts.OnEvent and not f.events.CHAT_MSG_ADDON then f.scripts.OnEvent(f, "PLAYER_LOGIN") end
+end
+OK(_G["BINDING_NAME_CLICK NullgatesBlessingsTopUp:MiddleButton"] == "Top Up your blessings" and BINDING_HEADER_NULLGATESBUFFS == "Nullgate's Buffs",
+    "they show Blessings' binding names under a Nullgate's Buffs heading")
+
 -- --- /nbuffs check and logout -------------------------------------------------------------
 SlashCmdList.NULLGATESBUFFS("check")
 local w = NullgateReportWindow

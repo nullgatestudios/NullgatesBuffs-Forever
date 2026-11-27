@@ -14,6 +14,7 @@
 2. **Each module file** starts with `ns = ns.Module("<key>")`: the module gets its own namespace, or the file stops there. The class addons list nothing special for this; `tools/sync_modules.py` adds the line when it copies them.
 3. **Settings:** Buffs also declares each class addon's saved variable (`NullgatesBlessingsDB`). When the class addon is loaded too, `Hub.ShareSettings` keeps the copy saved most recently (`savedAt`, written at logout) and both addons use that one table.
 4. The class addons load first (`OptionalDeps`), so Buffs knows whether they're running.
+5. **Key bindings:** Buffs can't declare a class addon's bindings (the game warns when a binding is loaded twice), so the sync declares `CLICK <button>:MiddleButton` for each `CLICK <button>:LeftButton`. The class buttons use a generic `type` attribute, so any mouse button casts; the hub shows the class addon's binding names under a Nullgate's Buffs heading.
 
 ## Keeping modules in step
 

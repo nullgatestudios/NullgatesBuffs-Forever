@@ -26,17 +26,29 @@ function Hub.StatusLines()
     return lines
 end
 
+-- Buffs' key bindings (Bindings.xml) click the class addons' buttons under their own names; they show the
+-- name the class addon (or the module) gives its binding.
+BINDING_HEADER_NULLGATESBUFFS = "Nullgate's Buffs"
+function Hub.NameBindings()
+    for _, pair in ipairs(Hub.BINDINGS or {}) do
+        _G["BINDING_NAME_" .. pair[1]] = _G["BINDING_NAME_" .. pair[2]] or pair[2]
+    end
+end
+
 local events = CreateFrame("Frame")
 events:SetScript("OnEvent", function(_, event, arg1)
     if event == "ADDON_LOADED" and arg1 == addonName then
         if type(NullgatesBuffsDB) ~= "table" then NullgatesBuffsDB = {} end
         ns.db = NullgatesBuffsDB
         Hub.ShareSettings()
+    elseif event == "PLAYER_LOGIN" then
+        Hub.NameBindings() -- after the module or class addon named its own
     elseif event == "PLAYER_LOGOUT" then
         if ns.db then ns.db.savedAt = time() end
     end
 end)
 events:RegisterEvent("ADDON_LOADED")
+events:RegisterEvent("PLAYER_LOGIN")
 events:RegisterEvent("PLAYER_LOGOUT")
 
 local function Help()

@@ -62,4 +62,4 @@ The addon uses your game's language automatically. You can switch each module's 
 ## Good to Know
 
 - **Settings carry over** the next time both Buffs and the class addon are loaded together. Your saved settings stay in the game's WTF folder even if you uninstall one of them.
-- **Key bindings** are the same in both, so your bound keys keep working when you switch.
+- **Key bindings:** Nullgate's Buffs has its own entries under Key Bindings > AddOns > Nullgate's Buffs. They press the same buttons as the class addon's, so a key bound there works whether the class addon or Buffs is running.

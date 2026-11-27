@@ -16,4 +16,5 @@ The first test version, with the paladin module. More classes follow in later be
 
 ### Good to know
 
+- **Key bindings** for the paladin buttons are listed under Nullgate's Buffs in Key Bindings. They work whether Blessings or Buffs is running. Keys bound in Blessings' own list stay with Blessings.
 - Settings carry over the next time both addons are loaded together. Saved settings stay in the game's WTF folder even after an addon is uninstalled.
