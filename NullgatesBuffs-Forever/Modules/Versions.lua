@@ -7,6 +7,7 @@ ns.Hub.MODULE_VERSIONS = {
     priest = { addon = "NullgatesFortitude-Forever", version = "1.0.0-beta.2" },
     warlock = { addon = "NullgatesWarlockArmors-Forever", version = "1.0.0-beta.2" },
     mage = { addon = "NullgatesMageIntellect-Forever", version = "1.0.0-beta.1" },
+    druid = { addon = "NullgatesDruidWild-Forever", version = "1.0.0-beta.1" },
 }
 
 ns.Hub.BINDINGS = {
@@ -18,4 +19,5 @@ ns.Hub.BINDINGS = {
     { "CLICK NullgatesWarlockArmorsArmor:MiddleButton", "CLICK NullgatesWarlockArmorsArmor:LeftButton" },
     { "CLICK NullgatesMageIntellectTopUp:MiddleButton", "CLICK NullgatesMageIntellectTopUp:LeftButton" },
     { "CLICK NullgatesMageIntellectArmor:MiddleButton", "CLICK NullgatesMageIntellectArmor:LeftButton" },
+    { "CLICK NullgatesDruidWildTopUp:MiddleButton", "CLICK NullgatesDruidWildTopUp:LeftButton" },
 }

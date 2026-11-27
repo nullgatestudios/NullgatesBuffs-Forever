@@ -2,11 +2,11 @@
 ## Title: |cff00c0ffNullgate's Buffs|r - |cffffd100Forever|r
 ## Notes: Every class's buffs in one addon: the same modules as Nullgate's class addons, sharing their settings.
 ## Author: Nullgate Studios
-## Version: 1.0.0-beta.6
+## Version: 1.0.0-beta.7
 ## X-Curse-Project-ID: 1836093
 ## IconTexture: Interface\Icons\Spell_Holy_WordFortitude
-## SavedVariablesPerCharacter: NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB, NullgatesWarlockArmorsDB, NullgatesMageIntellectDB
-## OptionalDeps: NullgatesAddonConfig-Forever, NullgatesBlessings-Forever, NullgatesFortitude-Forever, NullgatesWarlockArmors-Forever, NullgatesMageIntellect-Forever
+## SavedVariablesPerCharacter: NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB, NullgatesWarlockArmorsDB, NullgatesMageIntellectDB, NullgatesDruidWildDB
+## OptionalDeps: NullgatesAddonConfig-Forever, NullgatesBlessings-Forever, NullgatesFortitude-Forever, NullgatesWarlockArmors-Forever, NullgatesMageIntellect-Forever, NullgatesDruidWild-Forever
 ## X-License: Restricted - Source Available (All Rights Reserved, No Derivatives)
 ## X-Website: https://github.com/nullgatestudios/NullgatesBuffs-Forever
 
@@ -106,6 +106,26 @@ Modules\Mage\PlanWindow.lua
 Modules\Mage\Options.lua
 Modules\Mage\Check.lua
 Modules\Mage\Core.lua
+Modules\Druid\Locale.lua
+Modules\Druid\Locales\deDE.lua
+Modules\Druid\Locales\esES.lua
+Modules\Druid\Locales\frFR.lua
+Modules\Druid\Locales\itIT.lua
+Modules\Druid\Locales\ptBR.lua
+Modules\Druid\Locales\ruRU.lua
+Modules\Druid\Locales\koKR.lua
+Modules\Druid\Locales\zhCN.lua
+Modules\Druid\Locales\zhTW.lua
+Modules\Druid\Data\Buffs.lua
+Modules\Druid\Engine.lua
+Modules\Druid\Group.lua
+Modules\Druid\Plan.lua
+Modules\Druid\Macro.lua
+Modules\Druid\Buttons.lua
+Modules\Druid\PlanWindow.lua
+Modules\Druid\Options.lua
+Modules\Druid\Check.lua
+Modules\Druid\Core.lua
 # modules:end
 Check.lua
 Core.lua

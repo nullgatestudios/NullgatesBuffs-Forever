@@ -18,6 +18,7 @@ Hub.MODULES = {
     { key = "priest", class = "PRIEST", addon = "NullgatesFortitude-Forever", name = "Nullgate's Fortitude", db = "NullgatesFortitudeDB" },
     { key = "warlock", class = "WARLOCK", addon = "NullgatesWarlockArmors-Forever", name = "Nullgate's Warlock Armors", db = "NullgatesWarlockArmorsDB" },
     { key = "mage", class = "MAGE", addon = "NullgatesMageIntellect-Forever", name = "Nullgate's Mage Intellect", db = "NullgatesMageIntellectDB" },
+    { key = "druid", class = "DRUID", addon = "NullgatesDruidWild-Forever", name = "Nullgate's Druid Wild", db = "NullgatesDruidWildDB" },
 }
 
 local function IsLoaded(addon)

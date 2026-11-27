@@ -2,6 +2,13 @@
 
 All notable changes to **Nullgate's Buffs - Forever** are documented below.
 
+## [1.0.0-beta.7] - 2026-11-27
+
+### New
+
+- **Druid module:** everything **Nullgate's Druid Wild** does: Mark of the Wild shared between druids (Gift of the Wild in a raid) and Thorns on the tanks, with party frames, Top Up and the smart macro. It's the same code as Druid Wild 1.0.0-beta.1.
+- If Nullgate's Druid Wild is installed and turned on, it runs and Buffs steps aside for that class, sharing its settings.
+
 ## [1.0.0-beta.6] - 2026-11-27
 
 ### New

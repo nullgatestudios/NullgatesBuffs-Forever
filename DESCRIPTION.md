@@ -1,6 +1,6 @@
 **Nullgate's Buffs** is an all-in-one buff addon for **World of Warcraft: Forever**. It brings together Nullgate's class buff addons in one download and runs only the one for the character you're playing.
 
-> **Beta:** this version has the **paladin**, **priest**, **warlock** and **mage** modules. Druid, shaman, rogue, warrior and hunter modules follow in later betas. If something doesn't work, run `/nbuffs check`, then send us the results with a short description.
+> **Beta:** this version has the **paladin**, **priest**, **warlock**, **mage** and **druid** modules. Shaman, rogue, warrior and hunter modules follow in later betas. If something doesn't work, run `/nbuffs check`, then send us the results with a short description.
 
 ---
 
@@ -11,6 +11,7 @@
 - **Priest module:** everything **Nullgate's Fortitude** does. That means Fortitude, Divine Spirit and Shadow Protection at the right rank, shared between priests, with Prayer versions in a raid, party frames, Top Up, the smart macro, Fear Ward and an Inner Fire reminder.
 - **Warlock module:** everything **Nullgate's Warlock Armors** does. That means your armor (Fel Armor, Demon Armor or Demon Skin), plus Unending Breath and Detect Invisibility on your group, shared between warlocks, with party frames, Top Up and the smart macro.
 - **Mage module:** everything **Nullgate's Mage Intellect** does. That means Arcane Intellect shared between mages (Arcane Brilliance in a raid), Amplify or Dampen Magic, and your armor, with party frames, Top Up and the smart macro.
+- **Druid module:** everything **Nullgate's Druid Wild** does. That means Mark of the Wild shared between druids (Gift of the Wild in a raid) and Thorns on the tanks, with party frames, Top Up and the smart macro.
 - **Plays nicely with the class addons:** prefer just one class? Install that class's addon on its own. If it's installed and turned on, it runs and Nullgate's Buffs steps aside for that class.
 - **Shared settings:** Buffs and each class addon use the same settings, so switching between them keeps your setup.
 
@@ -20,7 +21,7 @@
 
 1. **Log in.** Nullgate's Buffs finds the module for your class.
 2. **If that class's own addon is running** (for example Nullgate's Blessings on a paladin), it handles your buffs and Buffs leaves it alone.
-3. **Otherwise the module runs inside Buffs**, with the same window, buttons and commands as the class addon: `/nbless` on a paladin, `/nfort` on a priest, `/narmor` on a warlock, `/nmage` on a mage.
+3. **Otherwise the module runs inside Buffs**, with the same window, buttons and commands as the class addon: `/nbless` on a paladin, `/nfort` on a priest, `/narmor` on a warlock, `/nmage` on a mage, `/ndruid` on a druid.
 
 ---
 
@@ -31,7 +32,7 @@
 | `/nbuffs` | Show which module is running for this character. |
 | `/nbuffs check` | Test the addon in your game client and open a bug report to copy. |
 
-Each module also has its class addon's commands: `/nbless` for paladins, `/nfort` for priests, `/narmor` for warlocks, `/nmage` for mages.
+Each module also has its class addon's commands: `/nbless` for paladins, `/nfort` for priests, `/narmor` for warlocks, `/nmage` for mages, `/ndruid` for druids.
 
 ---
 

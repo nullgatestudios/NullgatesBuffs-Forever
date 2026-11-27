@@ -40,7 +40,7 @@ end
 local function Login(class, loaded, saved)
     frames, printed = {}, {}
     SlashCmdList, SLASH_NULLGATESBUFFS1, SLASH_NULLGATESBLESSINGS1, SLASH_NULLGATESFORTITUDE1, SLASH_NULLGATESWARLOCKARMORS1 = {}, nil, nil, nil, nil
-    SLASH_NULLGATESMAGEINTELLECT1 = nil
+    SLASH_NULLGATESMAGEINTELLECT1, SLASH_NULLGATESDRUIDWILD1 = nil, nil
     NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB, NullgatesWarlockArmorsDB = nil, nil, nil, nil
     CreateFrame = NewFrame
     UIParent = NewFrame("Frame", "UIParent")
@@ -128,6 +128,9 @@ OK(ns.Hub.state.warlock == "active" and ns.Hub.Space("warlock").Engine ~= nil an
 ns = Login("MAGE", {}, {})
 OK(ns.Hub.state.mage == "active" and ns.Hub.Space("mage").Engine ~= nil and SLASH_NULLGATESMAGEINTELLECT1 == "/nmage",
     "a mage: the Mage Intellect module runs with its /nmage command")
+ns = Login("DRUID", {}, {})
+OK(ns.Hub.state.druid == "active" and ns.Hub.Space("druid").Engine ~= nil and SLASH_NULLGATESDRUIDWILD1 == "/ndruid",
+    "a druid: the Druid Wild module runs with its /ndruid command")
 ns = Login("PALADIN", {}, { buffsBlessings = { locked = true, savedAt = 50 } })
 
 -- --- /nbuffs check and logout -------------------------------------------------------------

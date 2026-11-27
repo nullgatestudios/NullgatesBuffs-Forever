@@ -8,4 +8,5 @@
     <Binding name="CLICK NullgatesWarlockArmorsArmor:MiddleButton"/>
     <Binding name="CLICK NullgatesMageIntellectTopUp:MiddleButton"/>
     <Binding name="CLICK NullgatesMageIntellectArmor:MiddleButton"/>
+    <Binding name="CLICK NullgatesDruidWildTopUp:MiddleButton"/>
 </Bindings>
