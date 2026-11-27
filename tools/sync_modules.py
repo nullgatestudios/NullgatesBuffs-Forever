@@ -6,7 +6,8 @@ what its class addon does. Edit the class addon, never the copy under Modules\\.
   python tools/sync_modules.py --src DIR    look for the class addon repos in DIR (default: the parent folder)
 
 For each module it:
-  - copies the Lua files the class addon's .toc loads (except NullgateReport.lua, which Buffs ships once),
+  - copies the Lua files the class addon's .toc loads (except the shared NullgateReport.lua and NullgateBuffKit.lua,
+    which Buffs ships once),
     adding one line after "local <name>, ns = ...": the module gets its own namespace from the hub, or
     the file stops right there when the module isn't running (other class, or the class addon is loaded);
   - lists those files in the Buffs .toc between "# modules:begin" and "# modules:end";
@@ -31,7 +32,7 @@ MODULES = [
 ]
 
 HEADER = re.compile(r"^local (\w+), ns = \.\.\.\s*$")
-SKIP = {"NullgateReport.lua"}
+SKIP = {"NullgateReport.lua", "NullgateBuffKit.lua"}  # shared files Buffs ships once
 
 
 def read(path):

@@ -2,7 +2,7 @@
 ## Title: |cff00c0ffNullgate's Buffs|r - |cffffd100Forever|r
 ## Notes: Every class's buffs in one addon: the same modules as Nullgate's class addons, sharing their settings.
 ## Author: Nullgate Studios
-## Version: 1.0.0-beta.2
+## Version: 1.0.0-beta.3
 ## X-Curse-Project-ID: 1836093
 ## IconTexture: Interface\Icons\Spell_Holy_WordFortitude
 ## SavedVariablesPerCharacter: NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB
@@ -22,6 +22,7 @@ Locales\koKR.lua
 Locales\zhCN.lua
 Locales\zhTW.lua
 NullgateReport.lua
+NullgateBuffKit.lua
 # modules:begin
 Modules\Versions.lua
 Modules\Paladin\Locale.lua

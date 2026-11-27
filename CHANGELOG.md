@@ -2,6 +2,12 @@
 
 All notable changes to **Nullgate's Buffs - Forever** are documented below.
 
+## [1.0.0-beta.3] - 2026-11-27
+
+### Changed
+
+- **Modules updated** to Nullgate's Blessings 1.0.0-beta.14 and Nullgate's Fortitude 1.0.0-beta.2, which now share their building blocks (`NullgateBuffKit.lua`). Buffs loads that shared file once for every module. Nothing changes in how the modules look or work.
+
 ## [1.0.0-beta.2] - 2026-11-27
 
 ### New

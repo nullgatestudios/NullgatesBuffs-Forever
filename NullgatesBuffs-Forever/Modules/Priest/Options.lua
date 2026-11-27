@@ -10,65 +10,10 @@ ns.Options = Options
 local FULL_TITLE = "Nullgate's Fortitude - Forever"
 local window
 
-local function Apply()
-    if ns.Refresh then ns.Refresh() end
-end
-
-local function Header(parent, text, y)
-    local label = parent:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge")
-    label:SetPoint("TOPLEFT", parent, "TOPLEFT", 16, y)
-    label:SetText(text)
-    return y - 28
-end
-
-local function Check(parent, text, get, set, y)
-    local box = CreateFrame("CheckButton", nil, parent, "UICheckButtonTemplate")
-    box:SetSize(24, 24)
-    box:SetPoint("TOPLEFT", parent, "TOPLEFT", 16, y)
-    box:SetChecked(get())
-    box:SetScript("OnClick", function(self) set(self:GetChecked() and true or false); Apply() end)
-    local label = parent:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
-    label:SetPoint("LEFT", box, "RIGHT", 4, 0)
-    label:SetText(text)
-    return y - 28
-end
-
--- A number with - and + buttons (works on every client, unlike slider templates).
-local function Stepper(parent, text, get, set, min, max, step, format, y)
-    local label = parent:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
-    label:SetPoint("TOPLEFT", parent, "TOPLEFT", 20, y - 4)
-    label:SetText(text)
-    local value = parent:CreateFontString(nil, "ARTWORK", "GameFontNormal")
-    value:SetPoint("TOPLEFT", parent, "TOPLEFT", 300, y - 4)
-    local function Show() value:SetText(string.format(format, get())) end
-    local function Change(delta)
-        local new = math.floor((get() + delta) / step + 0.5) * step
-        set(math.max(min, math.min(max, new)))
-        Show()
-        Apply()
-    end
-    local minus = CreateFrame("Button", nil, parent, "UIPanelButtonTemplate")
-    minus:SetSize(24, 20)
-    minus:SetPoint("TOPLEFT", parent, "TOPLEFT", 264, y)
-    minus:SetText("-")
-    minus:SetScript("OnClick", function() Change(-step) end)
-    local plus = CreateFrame("Button", nil, parent, "UIPanelButtonTemplate")
-    plus:SetSize(24, 20)
-    plus:SetPoint("TOPLEFT", parent, "TOPLEFT", 340, y)
-    plus:SetText("+")
-    plus:SetScript("OnClick", function() Change(step) end)
-    Show()
-    return y - 28
-end
-
-local function Button(parent, text, x, y, width, onClick)
-    local button = CreateFrame("Button", nil, parent, "UIPanelButtonTemplate")
-    button:SetSize(width, 22)
-    button:SetPoint("TOPLEFT", parent, "TOPLEFT", x, y)
-    button:SetText(text)
-    button:SetScript("OnClick", onClick)
-    return button
-end
+local K = NullgateBuffKit
+local W = K.Widgets(function() if ns.Refresh then ns.Refresh() end end)
+local Header, Check, Stepper = W.Header, W.Check, W.Stepper
+local function Button(parent, text, x, y, width, onClick) return W.Button(parent, text, x, y, width, onClick) end
 
 -- Lays out every setting inside container; returns the height used.
 function Options.Build(container)
@@ -148,27 +93,7 @@ function Options.Build(container)
 end
 
 local function OwnWindow()
-    if not window then
-        window = CreateFrame("Frame", "NullgatesFortitudeOptions", UIParent, "BasicFrameTemplateWithInset")
-        window:SetSize(400, 700)
-        window:SetPoint("CENTER")
-        window:SetFrameStrata("DIALOG")
-        window:SetToplevel(true)
-        window:SetMovable(true)
-        window:EnableMouse(true)
-        window:SetClampedToScreen(true)
-        window:RegisterForDrag("LeftButton")
-        window:SetScript("OnDragStart", window.StartMoving)
-        window:SetScript("OnDragStop", window.StopMovingOrSizing)
-        if type(window.SetTitle) == "function" then window:SetTitle(FULL_TITLE)
-        elseif type(window.TitleText) == "table" then window.TitleText:SetText(FULL_TITLE) end
-        local content = CreateFrame("Frame", nil, window)
-        content:SetPoint("TOPLEFT", window, "TOPLEFT", 4, -26)
-        content:SetPoint("BOTTOMRIGHT", window, "BOTTOMRIGHT", -4, 4)
-        window:SetHeight(Options.Build(content) + 30)
-        if UISpecialFrames then table.insert(UISpecialFrames, "NullgatesFortitudeOptions") end
-    end
-    window:Show()
+    window = K.ShowWindow("NullgatesFortitudeOptions", FULL_TITLE, 400, Options.Build, window)
 end
 
 function Options.Open(standalone)
@@ -181,21 +106,6 @@ function Options.Open(standalone)
     end
 end
 
--- Nullgate's Addon Config gives each addon a fixed-height page, so the settings go in a scroll frame
--- there (the hub hides the scroll bar when everything fits).
-local function BuildScrolling(container)
-    local scroll = CreateFrame("ScrollFrame", nil, container, "UIPanelScrollFrameTemplate")
-    scroll:SetPoint("TOPLEFT", container, "TOPLEFT", 0, 0)
-    scroll:SetPoint("BOTTOMRIGHT", container, "BOTTOMRIGHT", -24, 0)
-    local child = CreateFrame("Frame", nil, scroll)
-    child:SetSize(math.max(300, (container:GetWidth() or 0) - 24), 600)
-    scroll:SetScrollChild(child)
-    child:SetHeight(Options.Build(child))
-    local hub = NullgatesAddonConfigForever
-    local ui = hub and hub.UI
-    if ui and ui.SetupAutoScroll then ui:SetupAutoScroll(scroll, child) end
-end
-
 function Options.RegisterHub()
     local hub = NullgatesAddonConfigForever
     if Options.registered or not (hub and hub.RegisterModule and ns.db) then return end
@@ -206,7 +116,7 @@ function Options.RegisterHub()
         isNullgate = true,
         description = L["Priest buffs shared between priests: Fortitude, Spirit and Shadow Protection."],
         db = ns.db,
-        buildUI = function(container) BuildScrolling(container) end,
+        buildUI = function(container) K.BuildScrolling(container, Options.Build) end,
         toggleMovers = function(state) ns.db.locked = not state; ns.Buttons.Update() end,
         resetMovers = function() ns.Buttons.ResetPosition() end,
         isMoversUnlocked = function() return not ns.db.locked end,

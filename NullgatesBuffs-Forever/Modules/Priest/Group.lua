@@ -10,58 +10,17 @@ Group.PREFIX = "NGFort"
 local peers = {} -- [name] = hello info from other priests running the addon
 Group.peers = peers
 
-function Group.SpellName(spellID)
-    if not spellID then return nil end
-    if C_Spell and C_Spell.GetSpellName then return C_Spell.GetSpellName(spellID) end
-    return GetSpellInfo and (GetSpellInfo(spellID)) or nil
-end
-
-function Group.IsKnown(spellID)
-    local known = (C_SpellBook and C_SpellBook.IsSpellKnown) or IsSpellKnown or IsPlayerSpell
-    return known ~= nil and known(spellID) == true
-end
+local K = NullgateBuffKit
+Group.SpellName, Group.IsKnown, Group.IsSecret, Group.BareName = K.SpellName, K.IsKnown, K.IsSecret, K.BareName
+local IsSecret = K.IsSecret
 
 function Group.Me()
     return UnitName("player")
 end
 
-local function IsSecret(v) return issecretvalue ~= nil and issecretvalue(v) == true end
-Group.IsSecret = IsSecret
-
 -- --- Members -------------------------------------------------------------------------
 
-function Group.Members()
-    local list = {}
-    local function Add(unit, group)
-        if not UnitExists(unit) then return end
-        local _, class = UnitClass(unit)
-        local reachable = UnitIsConnected(unit) and not UnitIsDeadOrGhost(unit)
-        if reachable and not UnitIsUnit(unit, "player") then
-            -- Forever can return the range as secret values, which can't be tested: then it's unknown.
-            local inRange, checked = UnitInRange(unit)
-            if not (IsSecret(inRange) or IsSecret(checked)) and checked and not inRange then reachable = false end
-        end
-        local role = UnitGroupRolesAssigned and UnitGroupRolesAssigned(unit) or "NONE"
-        if IsSecret(role) then role = "NONE" end
-        list[#list + 1] = { unit = unit, name = UnitName(unit), class = class, level = UnitLevel(unit), group = group,
-                            role = role, reachable = reachable,
-                            mainTank = GetPartyAssignment and GetPartyAssignment("MAINTANK", unit) or false }
-    end
-    if IsInRaid() then
-        for i = 1, GetNumGroupMembers() do
-            local _, _, group = GetRaidRosterInfo(i)
-            Add("raid" .. i, group or 1)
-        end
-    else
-        Add("player", 1)
-        for i = 1, GetNumSubgroupMembers() do Add("party" .. i, 1) end
-    end
-    table.sort(list, function(a, b)
-        if a.group ~= b.group then return a.group < b.group end
-        return (a.name or "") < (b.name or "")
-    end)
-    return list
-end
+Group.Members = function() return K.Members() end
 
 -- The tank for Fear Ward: the group role or the raid's Main Tank, never you.
 function Group.Tank(members)
@@ -87,22 +46,7 @@ local function NameToKey()
     return nameToKey
 end
 
--- Forever won't let addons read some auras (secret values, usually in combat): asking for one is an
--- error, and hidden fields can't be compared. Returns the aura, nil past the last one, or false when
--- the game is hiding it.
-local function ReadAura(unit, i)
-    if C_UnitAuras and C_UnitAuras.GetAuraDataByIndex then
-        local S = C_Secrets
-        if S and S.ShouldUnitAuraIndexBeSecret and S.ShouldUnitAuraIndexBeSecret(unit, i, "HELPFUL") then return false end
-        local ok, a = pcall(C_UnitAuras.GetAuraDataByIndex, unit, i, "HELPFUL")
-        if not ok then return false end
-        if a and (IsSecret(a.name) or IsSecret(a.expirationTime) or IsSecret(a.spellId)) then return false end
-        return a
-    end
-    local name, _, _, _, duration, expires, caster, _, _, spellId = UnitBuff(unit, i)
-    if not name then return nil end
-    return { name = name, duration = duration, expirationTime = expires, sourceUnit = caster, spellId = spellId }
-end
+local ReadAura = K.ReadAura
 Group.ReadAura = ReadAura
 
 local lastRead = {} -- [unit] = { name, at, left }
@@ -166,16 +110,8 @@ end
 
 -- --- Messages ----------------------------------------------------------------------------
 
-local function Channel()
-    if IsInRaid() then return "RAID" end
-    if GetNumSubgroupMembers() > 0 then return "PARTY" end
-end
-
 function Group.Send(message)
-    local channel = Channel()
-    if channel and C_ChatInfo and C_ChatInfo.SendAddonMessage then
-        C_ChatInfo.SendAddonMessage(Group.PREFIX, message, channel)
-    end
+    K.Send(Group.PREFIX, message)
 end
 
 local helloQueued = false
@@ -189,13 +125,7 @@ function Group.Hello()
     end)
 end
 
--- A player's name without any "-Realm" part.
-local function BareName(name)
-    local n = Ambiguate and Ambiguate(name, "none") or name
-    if type(n) ~= "string" or IsSecret(n) then return n end
-    return n:match("^[^-]+") or n
-end
-Group.BareName = BareName
+local BareName = K.BareName
 
 -- Returns true when the message changed anything.
 function Group.OnMessage(prefix, message, _, sender)
