@@ -1,5 +1,5 @@
 -- Nullgate's Buffs: the hub. Loads the whole addon with stand-in game API in three situations:
---   a mage (no module for the class: nothing of the paladin module runs),
+--   a class without a module (nothing of the paladin module runs),
 --   a paladin with Nullgate's Blessings loaded (Blessings runs; the settings are shared, newest copy wins),
 --   a paladin without Blessings (the module runs inside Buffs).
 -- The module itself is tested by tests/modules/paladin_smoke.lua (Blessings' own smoke test).
@@ -40,6 +40,7 @@ end
 local function Login(class, loaded, saved)
     frames, printed = {}, {}
     SlashCmdList, SLASH_NULLGATESBUFFS1, SLASH_NULLGATESBLESSINGS1, SLASH_NULLGATESFORTITUDE1, SLASH_NULLGATESWARLOCKARMORS1 = {}, nil, nil, nil, nil
+    SLASH_NULLGATESMAGEINTELLECT1 = nil
     NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB, NullgatesWarlockArmorsDB = nil, nil, nil, nil
     CreateFrame = NewFrame
     UIParent = NewFrame("Frame", "UIParent")
@@ -67,9 +68,9 @@ local function Login(class, loaded, saved)
     return ns
 end
 
--- --- A mage: no module for the class ----------------------------------------------------
-local ns = Login("MAGE", {}, {})
-OK(ns.Hub.state.paladin == "other", "a mage: the paladin module doesn't run")
+-- --- A class without a module ------------------------------------------------------------
+local ns = Login("MONK", {}, {})
+OK(ns.Hub.state.paladin == "other", "a class without a module: the paladin module doesn't run")
 OK(ns.Hub.Space("paladin") == nil and SLASH_NULLGATESBLESSINGS1 == nil, "none of its files ran (no /nbless)")
 OK(SLASH_NULLGATESBUFFS1 == "/nbuffs", "the hub's /nbuffs is there")
 SlashCmdList.NULLGATESBUFFS("")
@@ -124,6 +125,9 @@ OK(ns.Hub.state.priest == "standalone" and SLASH_NULLGATESFORTITUDE1 == nil, "Fo
 ns = Login("WARLOCK", {}, {})
 OK(ns.Hub.state.warlock == "active" and ns.Hub.Space("warlock").Engine ~= nil and SLASH_NULLGATESWARLOCKARMORS1 == "/narmor",
     "a warlock: the Armors module runs with its /narmor command")
+ns = Login("MAGE", {}, {})
+OK(ns.Hub.state.mage == "active" and ns.Hub.Space("mage").Engine ~= nil and SLASH_NULLGATESMAGEINTELLECT1 == "/nmage",
+    "a mage: the Mage Intellect module runs with its /nmage command")
 ns = Login("PALADIN", {}, { buffsBlessings = { locked = true, savedAt = 50 } })
 
 -- --- /nbuffs check and logout -------------------------------------------------------------

@@ -30,6 +30,7 @@ MODULES = [
     ("paladin", "Paladin", "NullgatesBlessings-Forever"),
     ("priest", "Priest", "NullgatesFortitude-Forever"),
     ("warlock", "Warlock", "NullgatesWarlockArmors-Forever"),
+    ("mage", "Mage", "NullgatesMageIntellect-Forever"),
 ]
 
 HEADER = re.compile(r"^local (\w+), ns = \.\.\.\s*$")

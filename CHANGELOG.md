@@ -2,6 +2,13 @@
 
 All notable changes to **Nullgate's Buffs - Forever** are documented below.
 
+## [1.0.0-beta.6] - 2026-11-27
+
+### New
+
+- **Mage module:** everything **Nullgate's Mage Intellect** does: Arcane Intellect shared between mages (Arcane Brilliance in a raid), Amplify or Dampen Magic, and your armor, with party frames, Top Up and the smart macro. It's the same code as Mage Intellect 1.0.0-beta.1.
+- If Nullgate's Mage Intellect is installed and turned on, it runs and Buffs steps aside for that class, sharing its settings.
+
 ## [1.0.0-beta.5] - 2026-11-27
 
 ### New

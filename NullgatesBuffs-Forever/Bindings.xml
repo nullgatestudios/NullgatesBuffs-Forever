@@ -6,4 +6,6 @@
     <Binding name="CLICK NullgatesFortitudeFearWard:MiddleButton"/>
     <Binding name="CLICK NullgatesWarlockArmorsTopUp:MiddleButton"/>
     <Binding name="CLICK NullgatesWarlockArmorsArmor:MiddleButton"/>
+    <Binding name="CLICK NullgatesMageIntellectTopUp:MiddleButton"/>
+    <Binding name="CLICK NullgatesMageIntellectArmor:MiddleButton"/>
 </Bindings>
