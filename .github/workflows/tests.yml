@@ -1,0 +1,30 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Lua 5.1 (the game's Lua version)
+        run: sudo apt-get update && sudo apt-get install -y lua5.1
+
+      - name: Run the tests (the hub, and each class module with its class addon's own smoke test)
+        run: |
+          lua5.1 tests/smoke.lua && lua5.1 tests/locales.lua
+          for t in tests/modules/*.lua; do lua5.1 "$t"; done
+
+      - name: Check every module matches its class addon
+        run: |
+          for repo in $(python3 -c "import re;print(' '.join(re.findall(r'\"(Nullgates\w+-Forever)\"\)', open('tools/sync_modules.py').read())))"); do
+            git clone --depth 1 "https://github.com/nullgatestudios/$repo" "../$repo"
+          done
+          python3 tools/sync_modules.py --check
+
+      - name: Check the addon packages
+        run: python3 .github/scripts/curseforge.py zip dist

@@ -1,0 +1,49 @@
+## Interface: 16001
+## Title: |cff00c0ffNullgate's Buffs|r - |cffffd100Forever|r
+## Notes: Every class's buffs in one addon: the same modules as Nullgate's class addons, sharing their settings.
+## Author: Nullgate Studios
+## Version: 1.0.0-beta.1
+## IconTexture: Interface\Icons\Spell_Holy_WordFortitude
+## SavedVariablesPerCharacter: NullgatesBuffsDB, NullgatesBlessingsDB
+## OptionalDeps: NullgatesAddonConfig-Forever, NullgatesBlessings-Forever
+## X-License: Restricted - Source Available (All Rights Reserved, No Derivatives)
+## X-Website: https://github.com/nullgatestudios/NullgatesBuffs-Forever
+
+Hub.lua
+Locale.lua
+Locales\deDE.lua
+Locales\esES.lua
+Locales\frFR.lua
+Locales\itIT.lua
+Locales\ptBR.lua
+Locales\ruRU.lua
+Locales\koKR.lua
+Locales\zhCN.lua
+Locales\zhTW.lua
+NullgateReport.lua
+# modules:begin
+Modules\Versions.lua
+Modules\Paladin\Locale.lua
+Modules\Paladin\Locales\deDE.lua
+Modules\Paladin\Locales\esES.lua
+Modules\Paladin\Locales\frFR.lua
+Modules\Paladin\Locales\itIT.lua
+Modules\Paladin\Locales\ptBR.lua
+Modules\Paladin\Locales\ruRU.lua
+Modules\Paladin\Locales\koKR.lua
+Modules\Paladin\Locales\zhCN.lua
+Modules\Paladin\Locales\zhTW.lua
+Modules\Paladin\Data\Blessings.lua
+Modules\Paladin\Engine.lua
+Modules\Paladin\Group.lua
+Modules\Paladin\Inspect.lua
+Modules\Paladin\Plan.lua
+Modules\Paladin\Macro.lua
+Modules\Paladin\Buttons.lua
+Modules\Paladin\PlanWindow.lua
+Modules\Paladin\Options.lua
+Modules\Paladin\Check.lua
+Modules\Paladin\Core.lua
+# modules:end
+Check.lua
+Core.lua

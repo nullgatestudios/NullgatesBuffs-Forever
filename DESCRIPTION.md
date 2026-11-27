@@ -1,0 +1,65 @@
+**Nullgate's Buffs** is an all-in-one buff addon for **World of Warcraft: Forever**. It brings together Nullgate's class buff addons in one download and runs only the one for the character you're playing.
+
+> **Beta:** this first version has the **paladin** module. Priest, mage, druid, shaman, rogue, warrior, hunter and warlock modules follow in later betas. If something doesn't work, run `/nbuffs check`, then send us the results with a short description.
+
+---
+
+## Features
+
+- **One download, every class:** each character gets the module for its own class, and nothing else runs.
+- **Paladin module:** everything **Nullgate's Blessings** does. That means smart blessing assignments shared between paladins, the bar with Top Up and aura buttons, the plan window, the smart macro, auras and Oath of Light. It's the same code as Blessings, so it always works the same way.
+- **Plays nicely with the class addons:** prefer just one class? Install that class's addon on its own. If it's installed and turned on, it runs and Nullgate's Buffs steps aside for that class.
+- **Shared settings:** Buffs and each class addon use the same settings, so switching between them keeps your setup.
+
+---
+
+## How It Works
+
+1. **Log in.** Nullgate's Buffs finds the module for your class.
+2. **If that class's own addon is running** (for example Nullgate's Blessings on a paladin), it handles your buffs and Buffs leaves it alone.
+3. **Otherwise the module runs inside Buffs**, with the same window, buttons and commands as the class addon. On a paladin that's `/nbless`.
+
+---
+
+## Slash Commands
+
+| Command | Action |
+| :--- | :--- |
+| `/nbuffs` | Show which module is running for this character. |
+| `/nbuffs check` | Test the addon in your game client and open a bug report to copy. |
+
+Each module also has its class addon's commands, such as `/nbless` for paladins.
+
+---
+
+## Supported Languages
+
+All 10 languages the game client runs in:
+
+- English
+- Deutsch (German)
+- Español (Spanish)
+- Français (French)
+- Italiano (Italian)
+- Português do Brasil (Brazilian Portuguese)
+- Русский (Russian)
+- 한국어 (Korean)
+- 简体中文 (Simplified Chinese)
+- 繁體中文 (Traditional Chinese)
+
+The addon uses your game's language automatically. You can switch each module's language in its settings; it applies after a `/reload`. The translations were made with machine assistance, so some wording may not be quite right. Corrections are welcome: send a message here on CurseForge or [report on our website](https://nullgatestudios.com/report?addon=buffs).
+
+---
+
+## Installation
+
+1. Download the latest release.
+2. Extract the `NullgatesBuffs-Forever` folder into the `Interface\AddOns` folder of your World of Warcraft: Forever installation.
+3. Log in and type `/nbuffs`.
+
+---
+
+## Good to Know
+
+- **Settings carry over** the next time both Buffs and the class addon are loaded together. Your saved settings stay in the game's WTF folder even if you uninstall one of them.
+- **Key bindings** are the same in both, so your bound keys keep working when you switch.

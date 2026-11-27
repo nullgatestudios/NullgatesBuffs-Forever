@@ -1,0 +1,19 @@
+# Changelog - Nullgate's Buffs (Forever)
+
+All notable changes to **Nullgate's Buffs - Forever** are documented below.
+
+## [1.0.0-beta.1] - 2026-11-27: First Beta
+
+The first test version, with the paladin module. More classes follow in later betas.
+
+### New
+
+- **One addon for every class's buffs.** Nullgate's Buffs loads only the module for the class you're playing.
+- **Paladin module:** everything **Nullgate's Blessings** does (smart blessing assignments shared between paladins, auras, Oath of Light, the bar, the plan window and the smart macro), because it is the same code as Blessings 1.0.0-beta.13.
+- **Works with the class addons.** If Nullgate's Blessings is installed and turned on, it runs and Buffs leaves your paladin to it. Turn Blessings off and Buffs' paladin module takes over.
+- **Shared settings.** Buffs and Blessings save the same settings. When both are installed, whichever was used last wins, so a change in one carries over to the other.
+- `/nbuffs` shows which module is running for your character, and `/nbuffs check` opens a bug report to copy. The paladin module keeps Blessings' own commands, such as `/nbless`.
+
+### Good to know
+
+- Settings carry over the next time both addons are loaded together. Saved settings stay in the game's WTF folder even after an addon is uninstalled.

@@ -1,0 +1,5 @@
+<Bindings>
+    <!-- Copied from the class addons by tools/sync_modules.py -->
+    <Binding name="CLICK NullgatesBlessingsTopUp:LeftButton" header="NULLGATESBLESSINGS"/>
+    <Binding name="CLICK NullgatesBlessingsAura:LeftButton"/>
+</Bindings>
