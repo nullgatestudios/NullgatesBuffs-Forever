@@ -32,6 +32,8 @@ MODULES = [
     ("warlock", "Warlock", "NullgatesWarlockArmors-Forever"),
     ("mage", "Mage", "NullgatesMageIntellect-Forever"),
     ("druid", "Druid", "NullgatesDruidWild-Forever"),
+    ("shaman", "Shaman", "NullgatesTotems-Forever"),
+    ("rogue", "Rogue", "NullgatesPoisons-Forever"),
 ]
 
 HEADER = re.compile(r"^local (\w+), ns = \.\.\.\s*$")
@@ -58,7 +60,8 @@ def transform(text, key, source_name, rel):
     for i, line in enumerate(lines):
         m = HEADER.match(line)
         if m:
-            lines[i] = line.rstrip() + "; ns = ns.Module(%r); if not ns then return end" % key
+            # Inside Buffs the hub's namespace has Module(); a test loading one file into a bare table doesn't.
+            lines[i] = line.rstrip() + "; if ns.Module then ns = ns.Module(%r); if not ns then return end end" % key
             lines[i] = lines[i].replace("'", '"')
             note = "-- Copied from %s (%s) by tools/sync_modules.py. Edit it there, not here." % (source_name, rel)
             return note + nl + nl.join(lines)

@@ -1,7 +1,7 @@
 -- Copied from NullgatesBlessings-Forever (Options.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Blessings: settings. Options.Build(container) lays out every setting and is used
 -- both by the addon's own window and by Nullgate's Addon Config when installed.
-local addonName, ns = ...; ns = ns.Module("paladin"); if not ns then return end
+local addonName, ns = ...; if ns.Module then ns = ns.Module("paladin"); if not ns then return end end
 
 local L = ns.L
 local Options = {}

@@ -8,7 +8,7 @@
 --      blessing auras report their caster); the paladins heard from over addon messages.
 --   2. Whether Salvation shares the blessing slot: with Salvation and another blessing of yours on
 --      the same player, both show (separate) or only the last one cast (shared).
-local _, ns = ...; ns = ns.Module("paladin"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("paladin"); if not ns then return end end
 
 local Check = {}
 ns.Check = Check

@@ -1,6 +1,6 @@
 -- Copied from NullgatesBlessings-Forever (Locales/deDE.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Blessings: Deutsch (deDE). Keys are the English text.
-local _, ns = ...; ns = ns.Module("paladin"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("paladin"); if not ns then return end end
 
 ns.RegisterLanguagePack("deDE", "Deutsch", {
     ["Select link"] = "Link markieren",

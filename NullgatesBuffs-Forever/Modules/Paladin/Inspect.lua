@@ -3,7 +3,7 @@
 -- of combat and only when they're close enough. Only classes whose blessing list depends on spec are
 -- inspected (warriors, druids, shamans and paladins). What's learned is shared with the other
 -- paladins running the addon, so every copy plans with the same specs.
-local _, ns = ...; ns = ns.Module("paladin"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("paladin"); if not ns then return end end
 
 local Inspect = {}
 ns.Inspect = Inspect

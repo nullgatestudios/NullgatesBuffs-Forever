@@ -2,6 +2,15 @@
 
 All notable changes to **Nullgate's Buffs - Forever** are documented below.
 
+## [1.0.0-beta.8] - 2026-11-27
+
+### New
+
+- **Rogue module:** everything **Nullgate's Poisons** does: two buttons that apply your chosen poison to each weapon at the highest rank you carry, with warnings before a poison wears off or runs out of charges. It's the same code as Poisons 1.0.0-beta.3.
+- If Nullgate's Poisons is installed and turned on, it runs and Buffs steps aside for that class, sharing its settings.
+- **Shaman module:** everything **Nullgate's Totems** does: the four element buttons that drop your chosen totems at your highest rank, with timers, a party range list and a weapon imbue reminder. It's the same code as Totems 1.0.0-beta.5.
+- If Nullgate's Totems is installed and turned on, it runs and Buffs steps aside for that class, sharing its settings.
+
 ## [1.0.0-beta.7] - 2026-11-27
 
 ### New

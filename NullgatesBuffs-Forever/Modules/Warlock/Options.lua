@@ -1,7 +1,7 @@
 -- Copied from NullgatesWarlockArmors-Forever (Options.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Warlock Armors: settings. Options.Build(container) lays out every setting and is used both by the
 -- addon's own window and by Nullgate's Addon Config when installed (in a scroll frame there).
-local addonName, ns = ...; ns = ns.Module("warlock"); if not ns then return end
+local addonName, ns = ...; if ns.Module then ns = ns.Module("warlock"); if not ns then return end end
 
 local L = ns.L
 local K = NullgateBuffKit

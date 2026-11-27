@@ -1,6 +1,6 @@
 -- Copied from NullgatesFortitude-Forever (Locales/itIT.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Fortitude: Italiano (itIT). Keys are the English text.
-local _, ns = ...; ns = ns.Module("priest"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("priest"); if not ns then return end end
 
 ns.RegisterLanguagePack("itIT", "Italiano", {
     ["%s (with the talent)"] = "%s (con il talento)",

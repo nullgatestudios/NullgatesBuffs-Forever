@@ -1,7 +1,7 @@
 -- Copied from NullgatesBlessings-Forever (Group.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Blessings: the group, the blessings on each member and who cast them, and the hidden
 -- addon messages paladins running the addon share (their blessings, leanings, tank marks and locks).
-local _, ns = ...; ns = ns.Module("paladin"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("paladin"); if not ns then return end end
 
 local Group = {}
 ns.Group = Group

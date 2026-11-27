@@ -2,11 +2,11 @@
 ## Title: |cff00c0ffNullgate's Buffs|r - |cffffd100Forever|r
 ## Notes: Every class's buffs in one addon: the same modules as Nullgate's class addons, sharing their settings.
 ## Author: Nullgate Studios
-## Version: 1.0.0-beta.7
+## Version: 1.0.0-beta.8
 ## X-Curse-Project-ID: 1836093
 ## IconTexture: Interface\Icons\Spell_Holy_WordFortitude
-## SavedVariablesPerCharacter: NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB, NullgatesWarlockArmorsDB, NullgatesMageIntellectDB, NullgatesDruidWildDB
-## OptionalDeps: NullgatesAddonConfig-Forever, NullgatesBlessings-Forever, NullgatesFortitude-Forever, NullgatesWarlockArmors-Forever, NullgatesMageIntellect-Forever, NullgatesDruidWild-Forever
+## SavedVariablesPerCharacter: NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB, NullgatesWarlockArmorsDB, NullgatesMageIntellectDB, NullgatesDruidWildDB, NullgatesTotemsDB, NullgatesPoisonsDB
+## OptionalDeps: NullgatesAddonConfig-Forever, NullgatesBlessings-Forever, NullgatesFortitude-Forever, NullgatesWarlockArmors-Forever, NullgatesMageIntellect-Forever, NullgatesDruidWild-Forever, NullgatesTotems-Forever, NullgatesPoisons-Forever
 ## X-License: Restricted - Source Available (All Rights Reserved, No Derivatives)
 ## X-Website: https://github.com/nullgatestudios/NullgatesBuffs-Forever
 
@@ -126,6 +126,41 @@ Modules\Druid\PlanWindow.lua
 Modules\Druid\Options.lua
 Modules\Druid\Check.lua
 Modules\Druid\Core.lua
+Modules\Shaman\Locale.lua
+Modules\Shaman\Locales\deDE.lua
+Modules\Shaman\Locales\esES.lua
+Modules\Shaman\Locales\frFR.lua
+Modules\Shaman\Locales\itIT.lua
+Modules\Shaman\Locales\ptBR.lua
+Modules\Shaman\Locales\ruRU.lua
+Modules\Shaman\Locales\koKR.lua
+Modules\Shaman\Locales\zhCN.lua
+Modules\Shaman\Locales\zhTW.lua
+Modules\Shaman\Data\Totems.lua
+Modules\Shaman\Totems.lua
+Modules\Shaman\Units.lua
+Modules\Shaman\Buttons.lua
+Modules\Shaman\Options.lua
+Modules\Shaman\Check.lua
+Modules\Shaman\Core.lua
+Modules\Rogue\Locale.lua
+Modules\Rogue\Locales\deDE.lua
+Modules\Rogue\Locales\esES.lua
+Modules\Rogue\Locales\frFR.lua
+Modules\Rogue\Locales\itIT.lua
+Modules\Rogue\Locales\ptBR.lua
+Modules\Rogue\Locales\ruRU.lua
+Modules\Rogue\Locales\koKR.lua
+Modules\Rogue\Locales\zhCN.lua
+Modules\Rogue\Locales\zhTW.lua
+Modules\Rogue\Data\Poisons.lua
+Modules\Rogue\Items.lua
+Modules\Rogue\Poisons.lua
+Modules\Rogue\Warn.lua
+Modules\Rogue\Buttons.lua
+Modules\Rogue\Options.lua
+Modules\Rogue\Check.lua
+Modules\Rogue\Core.lua
 # modules:end
 Check.lua
 Core.lua

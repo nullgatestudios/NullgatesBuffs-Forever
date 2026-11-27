@@ -3,7 +3,7 @@
 -- rows. In a party you get one row per member (the most urgent of your buffs for them); in a raid one
 -- row per group, cast as Arcane Brilliance when everyone in the group can take it and you have Arcane
 -- Powder, else as a single buff on whoever in the group needs it most. Plus your armor.
-local _, ns = ...; ns = ns.Module("mage"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("mage"); if not ns then return end end
 
 local Plan = {}
 ns.Plan = Plan

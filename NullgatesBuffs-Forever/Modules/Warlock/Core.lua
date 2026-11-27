@@ -1,6 +1,6 @@
 -- Copied from NullgatesWarlockArmors-Forever (Core.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Warlock Armors: saved data, events, sync, the announcement and slash commands.
-local addonName, ns = ...; ns = ns.Module("warlock"); if not ns then return end
+local addonName, ns = ...; if ns.Module then ns = ns.Module("warlock"); if not ns then return end end
 
 local L = ns.L
 

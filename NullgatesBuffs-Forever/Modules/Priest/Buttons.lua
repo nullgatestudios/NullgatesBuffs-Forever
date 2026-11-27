@@ -3,7 +3,7 @@
 -- share is missing or lowest) and Inner Fire on top, Fear Ward on the tank, then one secure row per
 -- target in your plan (each party member in a party, each group in a raid) with the time left. Targets
 -- and spells can only change out of combat; the bar hides while every buff is fresh.
-local _, ns = ...; ns = ns.Module("priest"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("priest"); if not ns then return end end
 
 local L = ns.L
 local Buttons = {}

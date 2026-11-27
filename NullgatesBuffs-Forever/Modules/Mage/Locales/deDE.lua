@@ -1,6 +1,6 @@
 -- Copied from NullgatesMageIntellect-Forever (Locales/deDE.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Mage Intellect: Deutsch (deDE). Keys are the English text.
-local _, ns = ...; ns = ns.Module("mage"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("mage"); if not ns then return end end
 
 ns.RegisterLanguagePack("deDE", "Deutsch", {
     ["%s left."] = "Noch %s.",

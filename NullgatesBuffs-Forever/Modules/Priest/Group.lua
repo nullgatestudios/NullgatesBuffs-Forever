@@ -1,7 +1,7 @@
 -- Copied from NullgatesFortitude-Forever (Group.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Fortitude: the group, the priest buffs on each member, and the hidden addon messages
 -- priests running the addon share (what they know and have switched on).
-local _, ns = ...; ns = ns.Module("priest"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("priest"); if not ns then return end end
 
 local Group = {}
 ns.Group = Group

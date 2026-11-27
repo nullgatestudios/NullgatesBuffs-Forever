@@ -1,6 +1,6 @@
 -- Copied from NullgatesMageIntellect-Forever (Locales/koKR.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Mage Intellect: 한국어 (koKR). Keys are the English text.
-local _, ns = ...; ns = ns.Module("mage"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("mage"); if not ns then return end end
 
 ns.RegisterLanguagePack("koKR", "한국어", {
     ["%s left."] = "%s 남음.",

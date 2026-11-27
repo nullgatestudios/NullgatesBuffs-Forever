@@ -8,6 +8,8 @@ ns.Hub.MODULE_VERSIONS = {
     warlock = { addon = "NullgatesWarlockArmors-Forever", version = "1.0.0-beta.2" },
     mage = { addon = "NullgatesMageIntellect-Forever", version = "1.0.0-beta.1" },
     druid = { addon = "NullgatesDruidWild-Forever", version = "1.0.0-beta.1" },
+    shaman = { addon = "NullgatesTotems-Forever", version = "1.0.0-beta.5" },
+    rogue = { addon = "NullgatesPoisons-Forever", version = "1.0.0-beta.3" },
 }
 
 ns.Hub.BINDINGS = {
@@ -20,4 +22,12 @@ ns.Hub.BINDINGS = {
     { "CLICK NullgatesMageIntellectTopUp:MiddleButton", "CLICK NullgatesMageIntellectTopUp:LeftButton" },
     { "CLICK NullgatesMageIntellectArmor:MiddleButton", "CLICK NullgatesMageIntellectArmor:LeftButton" },
     { "CLICK NullgatesDruidWildTopUp:MiddleButton", "CLICK NullgatesDruidWildTopUp:LeftButton" },
+    { "CLICK NullgatesTotemsEarth:MiddleButton", "CLICK NullgatesTotemsEarth:LeftButton" },
+    { "CLICK NullgatesTotemsFire:MiddleButton", "CLICK NullgatesTotemsFire:LeftButton" },
+    { "CLICK NullgatesTotemsWater:MiddleButton", "CLICK NullgatesTotemsWater:LeftButton" },
+    { "CLICK NullgatesTotemsAir:MiddleButton", "CLICK NullgatesTotemsAir:LeftButton" },
+    { "CLICK NullgatesTotemsDropAll:MiddleButton", "CLICK NullgatesTotemsDropAll:LeftButton" },
+    { "CLICK NullgatesTotemsImbue:MiddleButton", "CLICK NullgatesTotemsImbue:LeftButton" },
+    { "CLICK NullgatesPoisonsMainHand:MiddleButton", "CLICK NullgatesPoisonsMainHand:LeftButton" },
+    { "CLICK NullgatesPoisonsOffHand:MiddleButton", "CLICK NullgatesPoisonsOffHand:LeftButton" },
 }

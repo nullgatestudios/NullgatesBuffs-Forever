@@ -4,7 +4,7 @@
 -- group, cast as Gift of the Wild when everyone in the group can take it and you have the reagent, else
 -- as a single buff on whoever in the group needs it most. Thorns only goes on tanks (and melee, when
 -- switched on).
-local _, ns = ...; ns = ns.Module("druid"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("druid"); if not ns then return end end
 
 local Plan = {}
 ns.Plan = Plan

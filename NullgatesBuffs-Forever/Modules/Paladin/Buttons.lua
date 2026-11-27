@@ -4,7 +4,7 @@
 -- tank (with the talent), then one secure row per target in your plan (each party member in a
 -- party, each class in a raid) with the time left on yours. Targets and spells can only change out
 -- of combat; the bar hides while every blessing is fresh.
-local _, ns = ...; ns = ns.Module("paladin"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("paladin"); if not ns then return end end
 
 local L = ns.L
 local Buttons = {}

@@ -1,7 +1,7 @@
 -- Copied from NullgatesDruidWild-Forever (PlanWindow.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Druid Wild: the plan window. Druids running the addon are rows, the party or each raid
 -- group is a column; each cell lists the buffs that druid keeps up there.
-local _, ns = ...; ns = ns.Module("druid"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("druid"); if not ns then return end end
 
 local L = ns.L
 local PlanWindow = {}

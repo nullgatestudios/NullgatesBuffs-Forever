@@ -1,7 +1,7 @@
 -- Copied from NullgatesDruidWild-Forever (Group.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Druid Wild: the group, the druid buffs on each member, and the hidden addon
 -- messages druids running the addon share (what they know and have switched on).
-local _, ns = ...; ns = ns.Module("druid"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("druid"); if not ns then return end end
 
 local Group = {}
 ns.Group = Group

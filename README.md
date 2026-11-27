@@ -1,6 +1,6 @@
 # Nullgate's Buffs - Forever
 
-> **Status: beta** (1.0.0-beta.7, paladin, priest, warlock, mage and druid modules). See [CHANGELOG.md](CHANGELOG.md).
+> **Status: beta** (1.0.0-beta.8, paladin, priest, warlock, mage, druid, shaman and rogue modules). See [CHANGELOG.md](CHANGELOG.md).
 
 **Nullgate's Buffs** is every Nullgate class buff addon in one download for **World of Warcraft: Forever**. Each class module is the class addon itself, copied in, so it does exactly what the class addon does and shares its settings.
 
@@ -11,6 +11,8 @@
 | Warlock | `Modules/Warlock` | [Nullgate's Warlock Armors](https://github.com/nullgatestudios/NullgatesWarlockArmors-Forever) |
 | Mage | `Modules/Mage` | [Nullgate's Mage Intellect](https://github.com/nullgatestudios/NullgatesMageIntellect-Forever) |
 | Druid | `Modules/Druid` | [Nullgate's Druid Wild](https://github.com/nullgatestudios/NullgatesDruidWild-Forever) |
+| Shaman | `Modules/Shaman` | [Nullgate's Totems](https://github.com/nullgatestudios/NullgatesTotems-Forever) |
+| Rogue | `Modules/Rogue` | [Nullgate's Poisons](https://github.com/nullgatestudios/NullgatesPoisons-Forever) |
 
 ## How It Works
 

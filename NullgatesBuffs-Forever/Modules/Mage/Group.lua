@@ -1,7 +1,7 @@
 -- Copied from NullgatesMageIntellect-Forever (Group.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Mage Intellect: the group, the mage buffs on each member (and your armor), and the hidden addon
 -- messages mages running the addon share (what they know and have switched on).
-local _, ns = ...; ns = ns.Module("mage"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("mage"); if not ns then return end end
 
 local Group = {}
 ns.Group = Group

@@ -1,6 +1,6 @@
 -- Copied from NullgatesFortitude-Forever (Locales/zhTW.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Fortitude: 繁體中文 (zhTW). Keys are the English text.
-local _, ns = ...; ns = ns.Module("priest"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("priest"); if not ns then return end end
 
 ns.RegisterLanguagePack("zhTW", "繁體中文", {
     ["%s (with the talent)"] = "%s（需要天賦）",

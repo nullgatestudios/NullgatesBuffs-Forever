@@ -3,7 +3,7 @@
 -- In a party you get one row per member (the most urgent of your buffs for them); in a raid one row per
 -- group, cast as the Prayer version when every member of the group can receive it and you have the
 -- candle, else as a single buff on whoever in the group needs it most.
-local _, ns = ...; ns = ns.Module("priest"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("priest"); if not ns then return end end
 
 local Plan = {}
 ns.Plan = Plan

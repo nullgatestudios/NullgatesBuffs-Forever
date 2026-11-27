@@ -2,7 +2,7 @@
 -- Nullgate's Fortitude: /nfort check, the in-game self test. It records what the addon depends on in
 -- this client (calls, the buff ranks you know, candles, the group and the plan) to chat and to
 -- NullgatesFortitudeDB.check, then opens the bug report window every Nullgate addon shares.
-local _, ns = ...; ns = ns.Module("priest"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("priest"); if not ns then return end end
 
 local Check = {}
 ns.Check = Check

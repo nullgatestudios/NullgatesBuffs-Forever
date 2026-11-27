@@ -1,6 +1,6 @@
 -- Copied from NullgatesFortitude-Forever (Locales/zhCN.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Fortitude: 简体中文 (zhCN). Keys are the English text.
-local _, ns = ...; ns = ns.Module("priest"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("priest"); if not ns then return end end
 
 ns.RegisterLanguagePack("zhCN", "简体中文", {
     ["%s (with the talent)"] = "%s（需要天赋）",

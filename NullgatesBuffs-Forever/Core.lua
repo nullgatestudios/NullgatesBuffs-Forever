@@ -41,14 +41,15 @@ events:SetScript("OnEvent", function(_, event, arg1)
         if type(NullgatesBuffsDB) ~= "table" then NullgatesBuffsDB = {} end
         ns.db = NullgatesBuffsDB
         Hub.ShareSettings()
-    elseif event == "PLAYER_LOGIN" then
-        Hub.NameBindings() -- after the module or class addon named its own
+        -- This frame was made after every module's, so the module (or the class addon, loaded first) has
+        -- named its own bindings by now. (Not on PLAYER_LOGIN: the class addons' tests find their event
+        -- frame as the last one listening for it.)
+        Hub.NameBindings()
     elseif event == "PLAYER_LOGOUT" then
         if ns.db then ns.db.savedAt = time() end
     end
 end)
 events:RegisterEvent("ADDON_LOADED")
-events:RegisterEvent("PLAYER_LOGIN")
 events:RegisterEvent("PLAYER_LOGOUT")
 
 local function Help()

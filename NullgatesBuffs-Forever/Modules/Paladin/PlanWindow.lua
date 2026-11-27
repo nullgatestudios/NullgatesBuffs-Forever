@@ -2,7 +2,7 @@
 -- Nullgate's Blessings: the plan window. Paladins are rows, players (party) or classes (raid) are
 -- columns; each cell is the blessing that paladin gives. Click a cell in your own row to lock it
 -- (cycling through the blessings, then back to smart); the leader or an assistant can lock any cell.
-local _, ns = ...; ns = ns.Module("paladin"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("paladin"); if not ns then return end end
 
 local L = ns.L
 local PlanWindow = {}

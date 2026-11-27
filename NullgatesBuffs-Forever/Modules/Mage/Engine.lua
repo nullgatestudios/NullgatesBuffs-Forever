@@ -5,7 +5,7 @@
 -- The group is split into slots: the whole party, or each raid group. For every buff, the mages who
 -- know it and have it switched on share the slots, rotated so that no mage gets every buff of every
 -- slot: slot s of buff k goes to mage ((s - 1) + (k - 1)) mod n + 1, mages sorted by name.
-local _, ns = ...; ns = ns.Module("mage"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("mage"); if not ns then return end end
 
 local Engine = {}
 ns.Engine = Engine

@@ -2,7 +2,7 @@
 -- Nullgate's Mage Intellect: /nmage check, the in-game self test. It records what the addon depends on in
 -- this client (calls, the buff and armor ranks you know, the group and the plan) to chat and to
 -- NullgatesMageIntellectDB.check, then opens the bug report window every Nullgate addon shares.
-local _, ns = ...; ns = ns.Module("mage"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("mage"); if not ns then return end end
 
 local Check = {}
 ns.Check = Check

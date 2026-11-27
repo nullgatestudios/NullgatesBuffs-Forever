@@ -1,6 +1,6 @@
 -- Copied from NullgatesWarlockArmors-Forever (Locales/ptBR.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Warlock Armors: Português (Brasil) (ptBR). Keys are the English text.
-local _, ns = ...; ns = ns.Module("warlock"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("warlock"); if not ns then return end end
 
 ns.RegisterLanguagePack("ptBR", "Português (Brasil)", {
     ["%s left."] = "Faltam %s.",

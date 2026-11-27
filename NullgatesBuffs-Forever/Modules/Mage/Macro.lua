@@ -3,7 +3,7 @@
 -- your friendly target, or tops up whoever in your plan needs it next when you have no friendly target.
 -- The game doesn't let secure code see who your target is in combat, so the macro is rewritten out of
 -- combat whenever your target, their buffs or the plan change; in combat it keeps what it had.
-local _, ns = ...; ns = ns.Module("mage"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("mage"); if not ns then return end end
 
 local L = ns.L
 local Macro = {}

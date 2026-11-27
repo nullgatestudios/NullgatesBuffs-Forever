@@ -1,6 +1,6 @@
 -- Copied from NullgatesFortitude-Forever (Locales/deDE.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Fortitude: Deutsch (deDE). Keys are the English text.
-local _, ns = ...; ns = ns.Module("priest"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("priest"); if not ns then return end end
 
 ns.RegisterLanguagePack("deDE", "Deutsch", {
     ["%s (with the talent)"] = "%s (mit dem Talent)",

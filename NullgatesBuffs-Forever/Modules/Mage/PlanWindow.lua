@@ -1,7 +1,7 @@
 -- Copied from NullgatesMageIntellect-Forever (PlanWindow.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Mage Intellect: the plan window. Mages running the addon are rows, the party or each raid
 -- group is a column; each cell lists the buffs that mage keeps up there.
-local _, ns = ...; ns = ns.Module("mage"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("mage"); if not ns then return end end
 
 local L = ns.L
 local PlanWindow = {}

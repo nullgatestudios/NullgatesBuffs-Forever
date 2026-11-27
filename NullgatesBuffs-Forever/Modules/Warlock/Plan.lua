@@ -2,7 +2,7 @@
 -- Nullgate's Warlock Armors: turns the group into the engine's inputs and the engine's plan into your rows. In
 -- a party you get one row per member (the most urgent of your buffs for them); in a raid one row per
 -- group, cast on whoever in it needs a buff most (warlock buffs have no group versions). Plus your armor.
-local _, ns = ...; ns = ns.Module("warlock"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("warlock"); if not ns then return end end
 
 local Plan = {}
 ns.Plan = Plan

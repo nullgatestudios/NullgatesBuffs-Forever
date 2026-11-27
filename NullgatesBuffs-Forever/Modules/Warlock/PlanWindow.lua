@@ -1,7 +1,7 @@
 -- Copied from NullgatesWarlockArmors-Forever (PlanWindow.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Warlock Armors: the plan window. Warlocks running the addon are rows, the party or each raid
 -- group is a column; each cell lists the buffs that warlock keeps up there.
-local _, ns = ...; ns = ns.Module("warlock"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("warlock"); if not ns then return end end
 
 local L = ns.L
 local PlanWindow = {}

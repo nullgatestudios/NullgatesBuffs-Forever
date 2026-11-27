@@ -1,6 +1,6 @@
 -- Copied from NullgatesBlessings-Forever (Locales/zhCN.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Blessings: 简体中文 (zhCN). Keys are the English text.
-local _, ns = ...; ns = ns.Module("paladin"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("paladin"); if not ns then return end end
 
 ns.RegisterLanguagePack("zhCN", "简体中文", {
     ["Select link"] = "选中链接",

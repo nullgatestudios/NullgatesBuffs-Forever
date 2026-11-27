@@ -40,7 +40,7 @@ end
 local function Login(class, loaded, saved)
     frames, printed = {}, {}
     SlashCmdList, SLASH_NULLGATESBUFFS1, SLASH_NULLGATESBLESSINGS1, SLASH_NULLGATESFORTITUDE1, SLASH_NULLGATESWARLOCKARMORS1 = {}, nil, nil, nil, nil
-    SLASH_NULLGATESMAGEINTELLECT1, SLASH_NULLGATESDRUIDWILD1 = nil, nil
+    SLASH_NULLGATESMAGEINTELLECT1, SLASH_NULLGATESDRUIDWILD1, SLASH_NULLGATESTOTEMS1, SLASH_NULLGATESPOISONS1 = nil, nil, nil, nil
     NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB, NullgatesWarlockArmorsDB = nil, nil, nil, nil
     CreateFrame = NewFrame
     UIParent = NewFrame("Frame", "UIParent")
@@ -110,7 +110,7 @@ OK(not bindings:find(":LeftButton", 1, true) and bindings:find('name="CLICK Null
     "Buffs declares its own binding names, not Blessings' (the game warns about bindings loaded twice)")
 _G["BINDING_NAME_CLICK NullgatesBlessingsTopUp:LeftButton"] = "Top Up your blessings"
 for _, f in ipairs(frames) do
-    if f.events.PLAYER_LOGIN and f.scripts.OnEvent and not f.events.CHAT_MSG_ADDON then f.scripts.OnEvent(f, "PLAYER_LOGIN") end
+    if f.events.PLAYER_LOGOUT and f.scripts.OnEvent and not f.events.CHAT_MSG_ADDON then f.scripts.OnEvent(f, "ADDON_LOADED", folder) end
 end
 OK(_G["BINDING_NAME_CLICK NullgatesBlessingsTopUp:MiddleButton"] == "Top Up your blessings" and BINDING_HEADER_NULLGATESBUFFS == "Nullgate's Buffs",
     "they show Blessings' binding names under a Nullgate's Buffs heading")
@@ -131,6 +131,10 @@ OK(ns.Hub.state.mage == "active" and ns.Hub.Space("mage").Engine ~= nil and SLAS
 ns = Login("DRUID", {}, {})
 OK(ns.Hub.state.druid == "active" and ns.Hub.Space("druid").Engine ~= nil and SLASH_NULLGATESDRUIDWILD1 == "/ndruid",
     "a druid: the Druid Wild module runs with its /ndruid command")
+ns = Login("SHAMAN", {}, {})
+OK(ns.Hub.state.shaman == "active" and SLASH_NULLGATESTOTEMS1 ~= nil, "a shaman: the Totems module runs with its command")
+ns = Login("ROGUE", { ["NullgatesPoisons-Forever"] = true }, {})
+OK(ns.Hub.state.rogue == "standalone" and SLASH_NULLGATESPOISONS1 == nil, "a rogue with Poisons loaded: the module stays off")
 ns = Login("PALADIN", {}, { buffsBlessings = { locked = true, savedAt = 50 } })
 
 -- --- /nbuffs check and logout -------------------------------------------------------------

@@ -1,7 +1,7 @@
 -- Copied from NullgatesBlessings-Forever (Core.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Blessings: saved data, events, sync, the announcement, the Symbol of Kings warning and
 -- slash commands.
-local addonName, ns = ...; ns = ns.Module("paladin"); if not ns then return end
+local addonName, ns = ...; if ns.Module then ns = ns.Module("paladin"); if not ns then return end end
 
 local L = ns.L
 

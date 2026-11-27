@@ -7,7 +7,7 @@
 -- is tried; the best gives each player their highest-wished blessings, then follows each paladin's
 -- leanings. Locks are applied first, then blessings paladins already have on the player are kept,
 -- and everyone else plans around them.
-local _, ns = ...; ns = ns.Module("paladin"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("paladin"); if not ns then return end end
 
 local Engine = {}
 ns.Engine = Engine

@@ -9,4 +9,12 @@
     <Binding name="CLICK NullgatesMageIntellectTopUp:MiddleButton"/>
     <Binding name="CLICK NullgatesMageIntellectArmor:MiddleButton"/>
     <Binding name="CLICK NullgatesDruidWildTopUp:MiddleButton"/>
+    <Binding name="CLICK NullgatesTotemsEarth:MiddleButton"/>
+    <Binding name="CLICK NullgatesTotemsFire:MiddleButton"/>
+    <Binding name="CLICK NullgatesTotemsWater:MiddleButton"/>
+    <Binding name="CLICK NullgatesTotemsAir:MiddleButton"/>
+    <Binding name="CLICK NullgatesTotemsDropAll:MiddleButton"/>
+    <Binding name="CLICK NullgatesTotemsImbue:MiddleButton"/>
+    <Binding name="CLICK NullgatesPoisonsMainHand:MiddleButton"/>
+    <Binding name="CLICK NullgatesPoisonsOffHand:MiddleButton"/>
 </Bindings>

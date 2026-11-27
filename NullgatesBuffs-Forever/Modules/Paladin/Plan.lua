@@ -2,7 +2,7 @@
 -- Nullgate's Blessings: turns the group into the engine's inputs and the engine's plan into your
 -- targets. In a party every member is planned for (normal blessings); in a raid every class is
 -- (Greater Blessings).
-local _, ns = ...; ns = ns.Module("paladin"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("paladin"); if not ns then return end end
 
 local Plan = {}
 ns.Plan = Plan

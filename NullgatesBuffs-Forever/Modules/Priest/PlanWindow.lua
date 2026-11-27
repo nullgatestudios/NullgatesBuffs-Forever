@@ -1,7 +1,7 @@
 -- Copied from NullgatesFortitude-Forever (PlanWindow.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Fortitude: the plan window. Priests running the addon are rows, the party or each raid
 -- group is a column; each cell lists the buffs that priest keeps up there.
-local _, ns = ...; ns = ns.Module("priest"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("priest"); if not ns then return end end
 
 local L = ns.L
 local PlanWindow = {}

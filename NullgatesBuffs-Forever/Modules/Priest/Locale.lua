@@ -3,7 +3,7 @@
 -- Language packs (Locales\<code>.lua) register a table keyed by the English text; a missing
 -- key falls back to English. The game's own language is used automatically ("auto"); the
 -- Language setting can pick any registered language instead (it applies after /reload).
-local _, ns = ...; ns = ns.Module("priest"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("priest"); if not ns then return end end
 
 local packs = { enUS = {} }
 ns.LANGUAGES = { { code = "enUS", name = "English" } } -- the order shown in the Language setting

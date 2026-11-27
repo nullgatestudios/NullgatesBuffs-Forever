@@ -1,6 +1,6 @@
 -- Copied from NullgatesBlessings-Forever (Locales/ruRU.lua) by tools/sync_modules.py. Edit it there, not here.
 -- Nullgate's Blessings: Русский (ruRU). Keys are the English text.
-local _, ns = ...; ns = ns.Module("paladin"); if not ns then return end
+local _, ns = ...; if ns.Module then ns = ns.Module("paladin"); if not ns then return end end
 
 ns.RegisterLanguagePack("ruRU", "Русский", {
     ["Select link"] = "Выделить ссылку",
