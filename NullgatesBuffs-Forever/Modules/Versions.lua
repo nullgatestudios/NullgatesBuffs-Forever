@@ -4,9 +4,12 @@ local _, ns = ...
 
 ns.Hub.MODULE_VERSIONS = {
     paladin = { addon = "NullgatesBlessings-Forever", version = "1.0.0-beta.13" },
+    priest = { addon = "NullgatesFortitude-Forever", version = "1.0.0-beta.1" },
 }
 
 ns.Hub.BINDINGS = {
     { "CLICK NullgatesBlessingsTopUp:MiddleButton", "CLICK NullgatesBlessingsTopUp:LeftButton" },
     { "CLICK NullgatesBlessingsAura:MiddleButton", "CLICK NullgatesBlessingsAura:LeftButton" },
+    { "CLICK NullgatesFortitudeTopUp:MiddleButton", "CLICK NullgatesFortitudeTopUp:LeftButton" },
+    { "CLICK NullgatesFortitudeFearWard:MiddleButton", "CLICK NullgatesFortitudeFearWard:LeftButton" },
 }

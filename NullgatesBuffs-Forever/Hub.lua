@@ -15,6 +15,7 @@ ns.Hub = Hub
 -- Must match tools/sync_modules.py.
 Hub.MODULES = {
     { key = "paladin", class = "PALADIN", addon = "NullgatesBlessings-Forever", name = "Nullgate's Blessings", db = "NullgatesBlessingsDB" },
+    { key = "priest", class = "PRIEST", addon = "NullgatesFortitude-Forever", name = "Nullgate's Fortitude", db = "NullgatesFortitudeDB" },
 }
 
 local function IsLoaded(addon)

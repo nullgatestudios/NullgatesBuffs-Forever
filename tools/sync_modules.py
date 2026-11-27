@@ -27,6 +27,7 @@ OUT = os.path.join(ROOT, ADDON)
 # key, folder under Modules\, class addon (repo and folder name). Hub.lua's MODULES must match.
 MODULES = [
     ("paladin", "Paladin", "NullgatesBlessings-Forever"),
+    ("priest", "Priest", "NullgatesFortitude-Forever"),
 ]
 
 HEADER = re.compile(r"^local (\w+), ns = \.\.\.\s*$")

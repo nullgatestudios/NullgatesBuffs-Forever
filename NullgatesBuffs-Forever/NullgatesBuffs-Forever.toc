@@ -2,11 +2,11 @@
 ## Title: |cff00c0ffNullgate's Buffs|r - |cffffd100Forever|r
 ## Notes: Every class's buffs in one addon: the same modules as Nullgate's class addons, sharing their settings.
 ## Author: Nullgate Studios
-## Version: 1.0.0-beta.1
+## Version: 1.0.0-beta.2
 ## X-Curse-Project-ID: 1836093
 ## IconTexture: Interface\Icons\Spell_Holy_WordFortitude
-## SavedVariablesPerCharacter: NullgatesBuffsDB, NullgatesBlessingsDB
-## OptionalDeps: NullgatesAddonConfig-Forever, NullgatesBlessings-Forever
+## SavedVariablesPerCharacter: NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB
+## OptionalDeps: NullgatesAddonConfig-Forever, NullgatesBlessings-Forever, NullgatesFortitude-Forever
 ## X-License: Restricted - Source Available (All Rights Reserved, No Derivatives)
 ## X-Website: https://github.com/nullgatestudios/NullgatesBuffs-Forever
 
@@ -45,6 +45,26 @@ Modules\Paladin\PlanWindow.lua
 Modules\Paladin\Options.lua
 Modules\Paladin\Check.lua
 Modules\Paladin\Core.lua
+Modules\Priest\Locale.lua
+Modules\Priest\Locales\deDE.lua
+Modules\Priest\Locales\esES.lua
+Modules\Priest\Locales\frFR.lua
+Modules\Priest\Locales\itIT.lua
+Modules\Priest\Locales\ptBR.lua
+Modules\Priest\Locales\ruRU.lua
+Modules\Priest\Locales\koKR.lua
+Modules\Priest\Locales\zhCN.lua
+Modules\Priest\Locales\zhTW.lua
+Modules\Priest\Data\Buffs.lua
+Modules\Priest\Engine.lua
+Modules\Priest\Group.lua
+Modules\Priest\Plan.lua
+Modules\Priest\Macro.lua
+Modules\Priest\Buttons.lua
+Modules\Priest\PlanWindow.lua
+Modules\Priest\Options.lua
+Modules\Priest\Check.lua
+Modules\Priest\Core.lua
 # modules:end
 Check.lua
 Core.lua

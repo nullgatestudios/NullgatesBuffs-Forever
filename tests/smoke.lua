@@ -39,8 +39,8 @@ end
 -- Loads the addon fresh. class: the player's class; loaded: [addon] = true for class addons already loaded.
 local function Login(class, loaded, saved)
     frames, printed = {}, {}
-    SlashCmdList, SLASH_NULLGATESBUFFS1, SLASH_NULLGATESBLESSINGS1 = {}, nil, nil
-    NullgatesBuffsDB, NullgatesBlessingsDB = nil, nil
+    SlashCmdList, SLASH_NULLGATESBUFFS1, SLASH_NULLGATESBLESSINGS1, SLASH_NULLGATESFORTITUDE1 = {}, nil, nil, nil
+    NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB = nil, nil, nil
     CreateFrame = NewFrame
     UIParent = NewFrame("Frame", "UIParent")
     print = function(text) printed[#printed + 1] = tostring(text) end
@@ -113,6 +113,15 @@ for _, f in ipairs(frames) do
 end
 OK(_G["BINDING_NAME_CLICK NullgatesBlessingsTopUp:MiddleButton"] == "Top Up your blessings" and BINDING_HEADER_NULLGATESBUFFS == "Nullgate's Buffs",
     "they show Blessings' binding names under a Nullgate's Buffs heading")
+
+-- --- A priest: the priest module runs, the paladin one doesn't ------------------------------------
+ns = Login("PRIEST", {}, {})
+OK(ns.Hub.state.priest == "active" and ns.Hub.state.paladin == "other", "a priest: the Fortitude module runs, Blessings doesn't")
+OK(ns.Hub.Space("priest").Engine ~= nil and SLASH_NULLGATESFORTITUDE1 == "/nfort" and SLASH_NULLGATESBLESSINGS1 == nil,
+    "with Fortitude's engine and its /nfort command, and no /nbless")
+ns = Login("PRIEST", { ["NullgatesFortitude-Forever"] = true }, {})
+OK(ns.Hub.state.priest == "standalone" and SLASH_NULLGATESFORTITUDE1 == nil, "Fortitude loaded on its own: the module stays off")
+ns = Login("PALADIN", {}, { buffsBlessings = { locked = true, savedAt = 50 } })
 
 -- --- /nbuffs check and logout -------------------------------------------------------------
 SlashCmdList.NULLGATESBUFFS("check")

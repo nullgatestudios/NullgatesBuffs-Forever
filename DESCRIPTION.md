@@ -1,6 +1,6 @@
 **Nullgate's Buffs** is an all-in-one buff addon for **World of Warcraft: Forever**. It brings together Nullgate's class buff addons in one download and runs only the one for the character you're playing.
 
-> **Beta:** this first version has the **paladin** module. Priest, mage, druid, shaman, rogue, warrior, hunter and warlock modules follow in later betas. If something doesn't work, run `/nbuffs check`, then send us the results with a short description.
+> **Beta:** this version has the **paladin** and **priest** modules. Mage, druid, shaman, rogue, warrior, hunter and warlock modules follow in later betas. If something doesn't work, run `/nbuffs check`, then send us the results with a short description.
 
 ---
 
@@ -8,6 +8,7 @@
 
 - **One download, every class:** each character gets the module for its own class, and nothing else runs.
 - **Paladin module:** everything **Nullgate's Blessings** does. That means smart blessing assignments shared between paladins, the bar with Top Up and aura buttons, the plan window, the smart macro, auras and Oath of Light. It's the same code as Blessings, so it always works the same way.
+- **Priest module:** everything **Nullgate's Fortitude** does. That means Fortitude, Divine Spirit and Shadow Protection at the right rank, shared between priests, with Prayer versions in a raid, party frames, Top Up, the smart macro, Fear Ward and an Inner Fire reminder.
 - **Plays nicely with the class addons:** prefer just one class? Install that class's addon on its own. If it's installed and turned on, it runs and Nullgate's Buffs steps aside for that class.
 - **Shared settings:** Buffs and each class addon use the same settings, so switching between them keeps your setup.
 
@@ -17,7 +18,7 @@
 
 1. **Log in.** Nullgate's Buffs finds the module for your class.
 2. **If that class's own addon is running** (for example Nullgate's Blessings on a paladin), it handles your buffs and Buffs leaves it alone.
-3. **Otherwise the module runs inside Buffs**, with the same window, buttons and commands as the class addon. On a paladin that's `/nbless`.
+3. **Otherwise the module runs inside Buffs**, with the same window, buttons and commands as the class addon: `/nbless` on a paladin, `/nfort` on a priest.
 
 ---
 
@@ -28,7 +29,7 @@
 | `/nbuffs` | Show which module is running for this character. |
 | `/nbuffs check` | Test the addon in your game client and open a bug report to copy. |
 
-Each module also has its class addon's commands, such as `/nbless` for paladins.
+Each module also has its class addon's commands: `/nbless` for paladins, `/nfort` for priests.
 
 ---
 

@@ -2,6 +2,13 @@
 
 All notable changes to **Nullgate's Buffs - Forever** are documented below.
 
+## [1.0.0-beta.2] - 2026-11-27
+
+### New
+
+- **Priest module:** everything **Nullgate's Fortitude** does. That's Power Word: Fortitude, Divine Spirit and Shadow Protection at the right rank, shared between priests, with Prayer versions in a raid, party frames, Top Up, the smart macro, Fear Ward on the tank and an Inner Fire reminder. It's the same code as Fortitude 1.0.0-beta.1.
+- If Nullgate's Fortitude is installed and turned on, it runs and Buffs steps aside for your priest, sharing its settings.
+
 ## [1.0.0-beta.1] - 2026-11-27: First Beta
 
 The first test version, with the paladin module. More classes follow in later betas.
