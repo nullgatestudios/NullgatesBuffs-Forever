@@ -5,8 +5,8 @@
 ## Version: 1.0.0-beta.4
 ## X-Curse-Project-ID: 1836093
 ## IconTexture: Interface\Icons\Spell_Holy_WordFortitude
-## SavedVariablesPerCharacter: NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB, NullgatesArmorsDB
-## OptionalDeps: NullgatesAddonConfig-Forever, NullgatesBlessings-Forever, NullgatesFortitude-Forever, NullgatesArmors-Forever
+## SavedVariablesPerCharacter: NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB, NullgatesWarlockArmorsDB
+## OptionalDeps: NullgatesAddonConfig-Forever, NullgatesBlessings-Forever, NullgatesFortitude-Forever, NullgatesWarlockArmors-Forever
 ## X-License: Restricted - Source Available (All Rights Reserved, No Derivatives)
 ## X-Website: https://github.com/nullgatestudios/NullgatesBuffs-Forever
 

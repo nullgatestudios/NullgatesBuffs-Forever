@@ -9,7 +9,7 @@
 - **One download, every class:** each character gets the module for its own class, and nothing else runs.
 - **Paladin module:** everything **Nullgate's Blessings** does. That means smart blessing assignments shared between paladins, the bar with Top Up and aura buttons, the plan window, the smart macro, auras and Oath of Light. It's the same code as Blessings, so it always works the same way.
 - **Priest module:** everything **Nullgate's Fortitude** does. That means Fortitude, Divine Spirit and Shadow Protection at the right rank, shared between priests, with Prayer versions in a raid, party frames, Top Up, the smart macro, Fear Ward and an Inner Fire reminder.
-- **Warlock module:** everything **Nullgate's Armors** does. That means your armor (Fel Armor, Demon Armor or Demon Skin), plus Unending Breath and Detect Invisibility on your group, shared between warlocks, with party frames, Top Up and the smart macro.
+- **Warlock module:** everything **Nullgate's Warlock Armors** does. That means your armor (Fel Armor, Demon Armor or Demon Skin), plus Unending Breath and Detect Invisibility on your group, shared between warlocks, with party frames, Top Up and the smart macro.
 - **Plays nicely with the class addons:** prefer just one class? Install that class's addon on its own. If it's installed and turned on, it runs and Nullgate's Buffs steps aside for that class.
 - **Shared settings:** Buffs and each class addon use the same settings, so switching between them keeps your setup.
 

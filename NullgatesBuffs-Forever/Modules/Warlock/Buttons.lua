@@ -1,5 +1,5 @@
--- Copied from NullgatesArmors-Forever (Buttons.lua) by tools/sync_modules.py. Edit it there, not here.
--- Nullgate's Armors: your bar. Top Up (whoever's buff from your share is missing or lowest) and your armor
+-- Copied from NullgatesWarlockArmors-Forever (Buttons.lua) by tools/sync_modules.py. Edit it there, not here.
+-- Nullgate's Warlock Armors: your bar. Top Up (whoever's buff from your share is missing or lowest) and your armor
 -- on top, then one secure row per target in your plan (each party member in a party, each group in a
 -- raid) with the time left. Targets and spells can only change out of combat; the bar hides while every
 -- buff is fresh.
@@ -54,12 +54,12 @@ end
 
 function Buttons.Create()
     if bar then return end
-    barObject = K.NewBar({ name = "NullgatesArmorsBar", db = ns.db, width = WIDTH, row = ROW, icon = ICON,
+    barObject = K.NewBar({ name = "NullgatesWarlockArmorsBar", db = ns.db, width = WIDTH, row = ROW, icon = ICON,
                            fill = { 0.45, 0.25, 0.6, 0.55 }, point = { -220, -220 }, tooltip = ShowTooltip })
     bar = barObject.frame
-    topUp = barObject.NewRow("NullgatesArmorsTopUp", true)
-    armor = barObject.NewSquare("NullgatesArmorsArmor")
-    for i = 1, SLOTS do slots[i] = barObject.NewRow("NullgatesArmorsSlot" .. i) end
+    topUp = barObject.NewRow("NullgatesWarlockArmorsTopUp", true)
+    armor = barObject.NewSquare("NullgatesWarlockArmorsArmor")
+    for i = 1, SLOTS do slots[i] = barObject.NewRow("NullgatesWarlockArmorsSlot" .. i) end
     Buttons.topUp, Buttons.armor = topUp, armor
     Buttons.Update()
 end

@@ -1,6 +1,6 @@
--- Copied from NullgatesArmors-Forever (tests/smoke.lua) by tools/sync_modules.py: the same test, run against the
+-- Copied from NullgatesWarlockArmors-Forever (tests/smoke.lua) by tools/sync_modules.py: the same test, run against the
 -- module inside Nullgate's Buffs. Edit it there, not here.
--- Nullgate's Armors: smoke test of the whole addon with stand-in game API.
+-- Nullgate's Warlock Armors: smoke test of the whole addon with stand-in game API.
 -- Logs in as a warlock in a party with another warlock (who runs the addon too), a warrior tank and two
 -- mages (one level 15), receives the other warlock's hello, and checks the bar follows the shared plan;
 -- then the armor (best known, or the one picked), Top Up, combat, the smart macro, a raid, settings and
@@ -134,10 +134,10 @@ local core
 for _, f in ipairs(frames) do if f.events.CHAT_MSG_ADDON then core = f end end
 local function Fire(event, ...) core.scripts.OnEvent(core, event, ...) end
 Fire("ADDON_LOADED", folder)
-OK(type(NullgatesArmorsDB) == "table" and NullgatesArmorsDB.buffs.breath == true and NullgatesArmorsDB.buffs.invisibility == true
-    and NullgatesArmorsDB.armor == "auto", "saved data gets its defaults (both buffs on, the best armor)")
-OK(SLASH_NULLGATESARMORS1 == "/narmor", "/narmor")
-OK(_G["BINDING_NAME_CLICK NullgatesArmorsArmor:LeftButton"] ~= nil, "the armor key binding has a name")
+OK(type(NullgatesWarlockArmorsDB) == "table" and NullgatesWarlockArmorsDB.buffs.breath == true and NullgatesWarlockArmorsDB.buffs.invisibility == true
+    and NullgatesWarlockArmorsDB.armor == "auto", "saved data gets its defaults (both buffs on, the best armor)")
+OK(SLASH_NULLGATESWARLOCKARMORS1 == "/narmor", "/narmor")
+OK(_G["BINDING_NAME_CLICK NullgatesWarlockArmorsArmor:LeftButton"] ~= nil, "the armor key binding has a name")
 Fire("PLAYER_LOGIN")
 Flush()
 OK(sent[1] and sent[1].prefix == "NGArmor" and sent[1].msg == "H;k=breath,invisibility;e=breath,invisibility", "a hello goes out to the party")
@@ -166,9 +166,9 @@ Flush()
 OK(Rows() == "Ashes=5697 Brimstone=5697 Frosty=5697 Lowbie=5697 Tanky=5697", "we keep Unending Breath; Brimstone takes Detect Invisibility")
 
 -- --- The armor ---------------------------------------------------------------------------------------
-local armor = NullgatesArmorsArmor
+local armor = NullgatesWarlockArmorsArmor
 OK(armor.attributes.spell == 403619 and armor.shown, "no armor on: the button shows Fel Armor, the best one known")
-NullgatesArmorsDB.armor = "demon"
+NullgatesWarlockArmorsDB.armor = "demon"
 Fire("UNIT_AURA", "player")
 Flush()
 OK(armor.attributes.spell == 11735, "picking Demon Armor in the settings: its highest rank")
@@ -178,7 +178,7 @@ Flush()
 OK(not armor.shown, "armor on with plenty of time: the button hides")
 
 -- --- Top Up and combat ----------------------------------------------------------------------------------
-local top = NullgatesArmorsTopUp
+local top = NullgatesWarlockArmorsTopUp
 OK(top.target == nil, "every Breath has 9 minutes: Top Up has nothing to do")
 auras.party4 = { { "Unending Breath", now + 100 } }
 Fire("UNIT_AURA", "party4")
@@ -195,7 +195,7 @@ Flush()
 OK(ns.Buttons.slots[1].stale == false, "and catch up when combat ends")
 
 -- --- The smart macro ---------------------------------------------------------------------------------------
-SlashCmdList.NULLGATESARMORS("macro")
+SlashCmdList.NULLGATESWARLOCKARMORS("macro")
 OK(macros[1] and macros[1].name == "NGArmor" and onCursor == 1, "/narmor macro makes the macro and puts it on the cursor")
 OK(macros[1].body:find("[@party4] Unending Breath", 1, true) ~= nil, "no target: it tops up the mage whose Breath ran out")
 units.target = { name = "Stranger", class = "MAGE", level = 60 }
@@ -217,21 +217,21 @@ Fire("GROUP_ROSTER_UPDATE")
 Flush()
 
 -- --- Plan window, announce, settings and /narmor check -----------------------------------------------------
-SlashCmdList.NULLGATESARMORS("")
-OK(NullgatesArmorsPlan and NullgatesArmorsPlan.shown, "/narmor opens the plan window")
-SlashCmdList.NULLGATESARMORS("announce")
+SlashCmdList.NULLGATESWARLOCKARMORS("")
+OK(NullgatesWarlockArmorsPlan and NullgatesWarlockArmorsPlan.shown, "/narmor opens the plan window")
+SlashCmdList.NULLGATESWARLOCKARMORS("announce")
 OK(said[1] == "PARTY: Ashes: Party Breath" and said[2] == "PARTY: Brimstone: Party Invisibility", "announce posts each warlock's share")
-SlashCmdList.NULLGATESARMORS("config")
-OK(NullgatesArmorsOptions and NullgatesArmorsOptions.shown, "/narmor config opens the settings")
-SlashCmdList.NULLGATESARMORS("check")
+SlashCmdList.NULLGATESWARLOCKARMORS("config")
+OK(NullgatesWarlockArmorsOptions and NullgatesWarlockArmorsOptions.shown, "/narmor config opens the settings")
+SlashCmdList.NULLGATESWARLOCKARMORS("check")
 do
     local w = NullgateReportWindow
-    OK(w and w.shown and w.url == "https://nullgatestudios.com/report?addon=armors", "check opens the shared report window with this addon's link")
+    OK(w and w.shown and w.url == "https://nullgatestudios.com/report?addon=warlock-armors", "check opens the shared report window with this addon's link")
 end
-local text = table.concat(NullgatesArmorsDB.check or {}, "\n")
+local text = table.concat(NullgatesWarlockArmorsDB.check or {}, "\n")
 OK(text:find("armor setting demon, keeping up demon", 1, true) ~= nil, "check reports the armor")
 Fire("PLAYER_LOGOUT")
-OK(type(NullgatesArmorsDB.savedAt) == "number", "logout records when the settings were saved (for Nullgate's Buffs)")
+OK(type(NullgatesWarlockArmorsDB.savedAt) == "number", "logout records when the settings were saved (for Nullgate's Buffs)")
 
 io.write(string.format("smoke: %d checks, %d failure(s)\n", checks, failures))
 if failures > 0 then os.exit(1) end

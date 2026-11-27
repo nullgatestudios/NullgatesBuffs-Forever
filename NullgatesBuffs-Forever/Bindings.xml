@@ -4,6 +4,6 @@
     <Binding name="CLICK NullgatesBlessingsAura:MiddleButton"/>
     <Binding name="CLICK NullgatesFortitudeTopUp:MiddleButton"/>
     <Binding name="CLICK NullgatesFortitudeFearWard:MiddleButton"/>
-    <Binding name="CLICK NullgatesArmorsTopUp:MiddleButton"/>
-    <Binding name="CLICK NullgatesArmorsArmor:MiddleButton"/>
+    <Binding name="CLICK NullgatesWarlockArmorsTopUp:MiddleButton"/>
+    <Binding name="CLICK NullgatesWarlockArmorsArmor:MiddleButton"/>
 </Bindings>

@@ -1,5 +1,5 @@
--- Copied from NullgatesArmors-Forever (Locale.lua) by tools/sync_modules.py. Edit it there, not here.
--- Nullgate's Armors: text lookup. Every user-facing string goes through ns.L["English text"].
+-- Copied from NullgatesWarlockArmors-Forever (Locale.lua) by tools/sync_modules.py. Edit it there, not here.
+-- Nullgate's Warlock Armors: text lookup. Every user-facing string goes through ns.L["English text"].
 -- Language packs (Locales\<code>.lua) register a table keyed by the English text; a missing
 -- key falls back to English. The game's own language is used automatically ("auto"); the
 -- Language setting can pick any registered language instead (it applies after /reload).

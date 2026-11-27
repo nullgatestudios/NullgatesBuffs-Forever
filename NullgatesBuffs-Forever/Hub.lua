@@ -16,7 +16,7 @@ ns.Hub = Hub
 Hub.MODULES = {
     { key = "paladin", class = "PALADIN", addon = "NullgatesBlessings-Forever", name = "Nullgate's Blessings", db = "NullgatesBlessingsDB" },
     { key = "priest", class = "PRIEST", addon = "NullgatesFortitude-Forever", name = "Nullgate's Fortitude", db = "NullgatesFortitudeDB" },
-    { key = "warlock", class = "WARLOCK", addon = "NullgatesArmors-Forever", name = "Nullgate's Armors", db = "NullgatesArmorsDB" },
+    { key = "warlock", class = "WARLOCK", addon = "NullgatesWarlockArmors-Forever", name = "Nullgate's Warlock Armors", db = "NullgatesWarlockArmorsDB" },
 }
 
 local function IsLoaded(addon)

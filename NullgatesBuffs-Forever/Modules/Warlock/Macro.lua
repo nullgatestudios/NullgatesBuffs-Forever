@@ -1,5 +1,5 @@
--- Copied from NullgatesArmors-Forever (Macro.lua) by tools/sync_modules.py. Edit it there, not here.
--- Nullgate's Armors: the smart macro. One character macro ("NGArmor") that casts the right buff on
+-- Copied from NullgatesWarlockArmors-Forever (Macro.lua) by tools/sync_modules.py. Edit it there, not here.
+-- Nullgate's Warlock Armors: the smart macro. One character macro ("NGArmor") that casts the right buff on
 -- your friendly target, or tops up whoever in your plan needs it next when you have no friendly target.
 -- The game doesn't let secure code see who your target is in combat, so the macro is rewritten out of
 -- combat whenever your target, their buffs or the plan change; in combat it keeps what it had.

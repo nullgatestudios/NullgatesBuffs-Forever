@@ -1,5 +1,5 @@
--- Copied from NullgatesArmors-Forever (Locales/zhTW.lua) by tools/sync_modules.py. Edit it there, not here.
--- Nullgate's Armors: 繁體中文 (zhTW). Keys are the English text.
+-- Copied from NullgatesWarlockArmors-Forever (Locales/zhTW.lua) by tools/sync_modules.py. Edit it there, not here.
+-- Nullgate's Warlock Armors: 繁體中文 (zhTW). Keys are the English text.
 local _, ns = ...; ns = ns.Module("warlock"); if not ns then return end
 
 ns.RegisterLanguagePack("zhTW", "繁體中文", {

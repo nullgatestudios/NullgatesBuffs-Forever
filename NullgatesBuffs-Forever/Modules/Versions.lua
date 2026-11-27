@@ -5,7 +5,7 @@ local _, ns = ...
 ns.Hub.MODULE_VERSIONS = {
     paladin = { addon = "NullgatesBlessings-Forever", version = "1.0.0-beta.14" },
     priest = { addon = "NullgatesFortitude-Forever", version = "1.0.0-beta.2" },
-    warlock = { addon = "NullgatesArmors-Forever", version = "1.0.0-beta.1" },
+    warlock = { addon = "NullgatesWarlockArmors-Forever", version = "1.0.0-beta.1" },
 }
 
 ns.Hub.BINDINGS = {
@@ -13,6 +13,6 @@ ns.Hub.BINDINGS = {
     { "CLICK NullgatesBlessingsAura:MiddleButton", "CLICK NullgatesBlessingsAura:LeftButton" },
     { "CLICK NullgatesFortitudeTopUp:MiddleButton", "CLICK NullgatesFortitudeTopUp:LeftButton" },
     { "CLICK NullgatesFortitudeFearWard:MiddleButton", "CLICK NullgatesFortitudeFearWard:LeftButton" },
-    { "CLICK NullgatesArmorsTopUp:MiddleButton", "CLICK NullgatesArmorsTopUp:LeftButton" },
-    { "CLICK NullgatesArmorsArmor:MiddleButton", "CLICK NullgatesArmorsArmor:LeftButton" },
+    { "CLICK NullgatesWarlockArmorsTopUp:MiddleButton", "CLICK NullgatesWarlockArmorsTopUp:LeftButton" },
+    { "CLICK NullgatesWarlockArmorsArmor:MiddleButton", "CLICK NullgatesWarlockArmorsArmor:LeftButton" },
 }

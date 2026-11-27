@@ -1,5 +1,5 @@
--- Copied from NullgatesArmors-Forever (Locales/koKR.lua) by tools/sync_modules.py. Edit it there, not here.
--- Nullgate's Armors: 한국어 (koKR). Keys are the English text.
+-- Copied from NullgatesWarlockArmors-Forever (Locales/koKR.lua) by tools/sync_modules.py. Edit it there, not here.
+-- Nullgate's Warlock Armors: 한국어 (koKR). Keys are the English text.
 local _, ns = ...; ns = ns.Module("warlock"); if not ns then return end
 
 ns.RegisterLanguagePack("koKR", "한국어", {

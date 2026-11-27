@@ -1,5 +1,5 @@
--- Copied from NullgatesArmors-Forever (Locales/ruRU.lua) by tools/sync_modules.py. Edit it there, not here.
--- Nullgate's Armors: Русский (ruRU). Keys are the English text.
+-- Copied from NullgatesWarlockArmors-Forever (Locales/ruRU.lua) by tools/sync_modules.py. Edit it there, not here.
+-- Nullgate's Warlock Armors: Русский (ruRU). Keys are the English text.
 local _, ns = ...; ns = ns.Module("warlock"); if not ns then return end
 
 ns.RegisterLanguagePack("ruRU", "Русский", {

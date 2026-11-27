@@ -6,8 +6,8 @@ All notable changes to **Nullgate's Buffs - Forever** are documented below.
 
 ### New
 
-- **Warlock module:** everything **Nullgate's Armors** does. It keeps up your armor (the best you know, Forever's new Fel Armor first, or the one you pick), plus Unending Breath and Detect Invisibility on your group, shared between warlocks, with party frames, Top Up and the smart macro. It's the same code as Armors 1.0.0-beta.1.
-- If Nullgate's Armors is installed and turned on, it runs and Buffs steps aside for your warlock, sharing its settings.
+- **Warlock module:** everything **Nullgate's Warlock Armors** does. It keeps up your armor (the best you know, Forever's new Fel Armor first, or the one you pick), plus Unending Breath and Detect Invisibility on your group, shared between warlocks, with party frames, Top Up and the smart macro. It's the same code as Warlock Armors 1.0.0-beta.1.
+- If Nullgate's Warlock Armors is installed and turned on, it runs and Buffs steps aside for your warlock, sharing its settings.
 
 ## [1.0.0-beta.3] - 2026-11-27
 

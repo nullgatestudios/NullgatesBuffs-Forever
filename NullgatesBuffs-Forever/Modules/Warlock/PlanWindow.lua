@@ -1,5 +1,5 @@
--- Copied from NullgatesArmors-Forever (PlanWindow.lua) by tools/sync_modules.py. Edit it there, not here.
--- Nullgate's Armors: the plan window. Warlocks running the addon are rows, the party or each raid
+-- Copied from NullgatesWarlockArmors-Forever (PlanWindow.lua) by tools/sync_modules.py. Edit it there, not here.
+-- Nullgate's Warlock Armors: the plan window. Warlocks running the addon are rows, the party or each raid
 -- group is a column; each cell lists the buffs that warlock keeps up there.
 local _, ns = ...; ns = ns.Module("warlock"); if not ns then return end
 
@@ -31,7 +31,7 @@ end
 PlanWindow.ColumnName = ColumnName
 
 local function Build()
-    frame = CreateFrame("Frame", "NullgatesArmorsPlan", UIParent, "BasicFrameTemplateWithInset")
+    frame = CreateFrame("Frame", "NullgatesWarlockArmorsPlan", UIParent, "BasicFrameTemplateWithInset")
     frame:SetFrameStrata("DIALOG")
     frame:SetToplevel(true)
     frame:SetPoint("CENTER")
@@ -43,7 +43,7 @@ local function Build()
     frame:SetScript("OnDragStop", frame.StopMovingOrSizing)
     if type(frame.SetTitle) == "function" then frame:SetTitle(L["Buff plan"])
     elseif type(frame.TitleText) == "table" then frame.TitleText:SetText(L["Buff plan"]) end
-    if UISpecialFrames then table.insert(UISpecialFrames, "NullgatesArmorsPlan") end
+    if UISpecialFrames then table.insert(UISpecialFrames, "NullgatesWarlockArmorsPlan") end
     local announce = CreateFrame("Button", nil, frame, "UIPanelButtonTemplate")
     announce:SetSize(90, 20)
     announce:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -8, 6)

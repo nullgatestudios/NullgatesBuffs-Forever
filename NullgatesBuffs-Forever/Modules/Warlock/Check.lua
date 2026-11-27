@@ -1,7 +1,7 @@
--- Copied from NullgatesArmors-Forever (Check.lua) by tools/sync_modules.py. Edit it there, not here.
--- Nullgate's Armors: /narmor check, the in-game self test. It records what the addon depends on in
+-- Copied from NullgatesWarlockArmors-Forever (Check.lua) by tools/sync_modules.py. Edit it there, not here.
+-- Nullgate's Warlock Armors: /narmor check, the in-game self test. It records what the addon depends on in
 -- this client (calls, the buff and armor ranks you know, the group and the plan) to chat and to
--- NullgatesArmorsDB.check, then opens the bug report window every Nullgate addon shares.
+-- NullgatesWarlockArmorsDB.check, then opens the bug report window every Nullgate addon shares.
 local _, ns = ...; ns = ns.Module("warlock"); if not ns then return end
 
 local Check = {}
@@ -10,23 +10,23 @@ ns.Check = Check
 local LOG_LIMIT = 400
 
 local function Log(text)
-    local db = NullgatesArmorsDB
+    local db = NullgatesWarlockArmorsDB
     if db then
         db.check = db.check or {}
         local log = db.check
         if #log >= LOG_LIMIT then table.remove(log, 1) end
         log[#log + 1] = text
     end
-    print("|cff00c0ffNullgate's Armors check:|r " .. text)
-    if NullgateReport then NullgateReport.Update("armors") end
+    print("|cff00c0ffNullgate's Warlock Armors check:|r " .. text)
+    if NullgateReport then NullgateReport.Update("warlock-armors") end
 end
 Check.Log = Log
 
 function Check.ShowReport()
     local L = ns.L
     return NullgateReport.Show({
-        slug = "armors", name = "Nullgate's Armors", addon = "NullgatesArmors-Forever", command = "/narmor check",
-        lines = function() return NullgatesArmorsDB and NullgatesArmorsDB.check end,
+        slug = "warlock-armors", name = "Nullgate's Warlock Armors", addon = "NullgatesWarlockArmors-Forever", command = "/narmor check",
+        lines = function() return NullgatesWarlockArmorsDB and NullgatesWarlockArmorsDB.check end,
         title = L["Bug report"], selectAll = L["Select all"], selectLink = L["Select link"],
         help = L["Press Ctrl+C to copy this report, then paste it into a new report at the link below, with a few words on what happened."],
     })
@@ -42,7 +42,7 @@ local function Exists(path)
 end
 
 function Check.Run()
-    if NullgatesArmorsDB then NullgatesArmorsDB.check = {} end
+    if NullgatesWarlockArmorsDB then NullgatesWarlockArmorsDB.check = {} end
     local _, class = UnitClass("player")
     Log(string.format("client %s, build %s, interface %s; class %s, level %s; data build %s",
         tostring(GetBuildInfo and select(1, GetBuildInfo())), tostring(GetBuildInfo and select(2, GetBuildInfo())),

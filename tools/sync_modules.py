@@ -29,7 +29,7 @@ OUT = os.path.join(ROOT, ADDON)
 MODULES = [
     ("paladin", "Paladin", "NullgatesBlessings-Forever"),
     ("priest", "Priest", "NullgatesFortitude-Forever"),
-    ("warlock", "Warlock", "NullgatesArmors-Forever"),
+    ("warlock", "Warlock", "NullgatesWarlockArmors-Forever"),
 ]
 
 HEADER = re.compile(r"^local (\w+), ns = \.\.\.\s*$")

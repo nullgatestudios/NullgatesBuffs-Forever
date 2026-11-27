@@ -8,7 +8,7 @@
 | :--- | :--- | :--- |
 | Paladin | `Modules/Paladin` | [Nullgate's Blessings](https://github.com/nullgatestudios/NullgatesBlessings-Forever) |
 | Priest | `Modules/Priest` | [Nullgate's Fortitude](https://github.com/nullgatestudios/NullgatesFortitude-Forever) |
-| Warlock | `Modules/Warlock` | [Nullgate's Armors](https://github.com/nullgatestudios/NullgatesArmors-Forever) |
+| Warlock | `Modules/Warlock` | [Nullgate's Warlock Armors](https://github.com/nullgatestudios/NullgatesWarlockArmors-Forever) |
 
 ## How It Works
 

@@ -1,5 +1,5 @@
--- Copied from NullgatesArmors-Forever (Options.lua) by tools/sync_modules.py. Edit it there, not here.
--- Nullgate's Armors: settings. Options.Build(container) lays out every setting and is used both by the
+-- Copied from NullgatesWarlockArmors-Forever (Options.lua) by tools/sync_modules.py. Edit it there, not here.
+-- Nullgate's Warlock Armors: settings. Options.Build(container) lays out every setting and is used both by the
 -- addon's own window and by Nullgate's Addon Config when installed (in a scroll frame there).
 local addonName, ns = ...; ns = ns.Module("warlock"); if not ns then return end
 
@@ -8,7 +8,7 @@ local K = NullgateBuffKit
 local Options = {}
 ns.Options = Options
 
-local FULL_TITLE = "Nullgate's Armors - Forever"
+local FULL_TITLE = "Nullgate's Warlock Armors - Forever"
 local window
 local W = K.Widgets(function() if ns.Refresh then ns.Refresh() end end)
 
@@ -71,7 +71,7 @@ function Options.Build(container)
 end
 
 local function OwnWindow()
-    window = K.ShowWindow("NullgatesArmorsOptions", FULL_TITLE, 400, Options.Build, window)
+    window = K.ShowWindow("NullgatesWarlockArmorsOptions", FULL_TITLE, 400, Options.Build, window)
 end
 
 function Options.Open(standalone)
@@ -89,7 +89,7 @@ function Options.RegisterHub()
     if Options.registered or not (hub and hub.RegisterModule and ns.db) then return end
     hub:RegisterModule(addonName, {
         name = FULL_TITLE,
-        sidebarName = "Armors",
+        sidebarName = "Warlock Armors",
         author = "Nullgate Studios",
         isNullgate = true,
         description = L["Warlock buffs: your armor, plus Unending Breath and Detect Invisibility shared between warlocks."],

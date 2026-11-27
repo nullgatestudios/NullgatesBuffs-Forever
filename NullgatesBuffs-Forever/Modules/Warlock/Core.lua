@@ -1,5 +1,5 @@
--- Copied from NullgatesArmors-Forever (Core.lua) by tools/sync_modules.py. Edit it there, not here.
--- Nullgate's Armors: saved data, events, sync, the announcement and slash commands.
+-- Copied from NullgatesWarlockArmors-Forever (Core.lua) by tools/sync_modules.py. Edit it there, not here.
+-- Nullgate's Warlock Armors: saved data, events, sync, the announcement and slash commands.
 local addonName, ns = ...; ns = ns.Module("warlock"); if not ns then return end
 
 local L = ns.L
@@ -34,7 +34,7 @@ local function Merge(target, defaults)
 end
 
 function ns.Print(text)
-    print("|cff00c0ffArmors:|r " .. tostring(text))
+    print("|cff00c0ffWarlock Armors:|r " .. tostring(text))
 end
 
 -- Secure rows and the macro only change out of combat (the kit's queue).
@@ -84,20 +84,20 @@ function ns.Refresh()
     end)
 end
 
-BINDING_HEADER_NULLGATESARMORS = "Nullgate's Armors"
+BINDING_HEADER_NULLGATESWARLOCKARMORS = "Nullgate's Warlock Armors"
 
 local events = CreateFrame("Frame")
 events:SetScript("OnEvent", function(_, event, ...)
     local arg1 = ...
     if event == "ADDON_LOADED" then
         if arg1 == addonName then
-            if type(NullgatesArmorsDB) ~= "table" then NullgatesArmorsDB = {} end
-            Merge(NullgatesArmorsDB, ns.DEFAULTS)
-            ns.db = NullgatesArmorsDB
+            if type(NullgatesWarlockArmorsDB) ~= "table" then NullgatesWarlockArmorsDB = {} end
+            Merge(NullgatesWarlockArmorsDB, ns.DEFAULTS)
+            ns.db = NullgatesWarlockArmorsDB
             ns.SetLanguage(ns.db.language)
             if C_ChatInfo and C_ChatInfo.RegisterAddonMessagePrefix then C_ChatInfo.RegisterAddonMessagePrefix(ns.Group.PREFIX) end
-            _G["BINDING_NAME_CLICK NullgatesArmorsTopUp:LeftButton"] = L["Top Up your buffs"]
-            _G["BINDING_NAME_CLICK NullgatesArmorsArmor:LeftButton"] = L["Put on your armor"]
+            _G["BINDING_NAME_CLICK NullgatesWarlockArmorsTopUp:LeftButton"] = L["Top Up your buffs"]
+            _G["BINDING_NAME_CLICK NullgatesWarlockArmorsArmor:LeftButton"] = L["Put on your armor"]
         end
         if arg1 == addonName or arg1 == "NullgatesAddonConfig-Forever" then ns.Options.RegisterHub() end
     elseif event == "PLAYER_LOGIN" then
@@ -151,9 +151,9 @@ local function Help()
     print("  /narmor check - " .. L["test the addon in this client and open a bug report to copy"])
 end
 
-SLASH_NULLGATESARMORS1 = "/narmor"
-SLASH_NULLGATESARMORS2 = "/armors"
-SlashCmdList["NULLGATESARMORS"] = function(msg)
+SLASH_NULLGATESWARLOCKARMORS1 = "/narmor"
+SLASH_NULLGATESWARLOCKARMORS2 = "/armors"
+SlashCmdList["NULLGATESWARLOCKARMORS"] = function(msg)
     local command = string.lower((msg or ""):match("^%s*(%S*)") or "")
     if command == "check" then
         ns.Check.Run()
