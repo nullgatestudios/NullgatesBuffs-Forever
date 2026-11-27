@@ -202,7 +202,20 @@ units.target = { name = "Stranger", class = "MAGE", level = 60 }
 Fire("PLAYER_TARGET_CHANGED")
 Flush()
 OK(macros[1].body:find("[@target,help,nodead] Unending Breath", 1, true) ~= nil, "a stranger: the buff they're missing that we know")
+auras.player = { { "Unending Breath", now + 540 } } -- armor gone
+Fire("UNIT_AURA", "player")
+Flush()
+OK(macros[1].body:find("[@target,help,nodead] Unending Breath; [@player] Demon Armor", 1, true) ~= nil,
+    "armor gone: the friendly target first, then your armor")
 units.target = nil
+Fire("PLAYER_TARGET_CHANGED")
+Flush()
+OK(macros[1].body:find("/cast [@player] Demon Armor", 1, true) ~= nil and not macros[1].body:find("[@party4]", 1, true),
+    "no target: your armor comes before the group's Top Up")
+auras.player = { { "Unending Breath", now + 540 }, { "Demon Armor", now + 1700 } }
+Fire("UNIT_AURA", "player")
+Flush()
+OK(macros[1].body:find("[@party4] Unending Breath", 1, true) ~= nil, "armor back on: Top Up again")
 
 -- --- A raid: rows by group ---------------------------------------------------------------------------------
 raid = true

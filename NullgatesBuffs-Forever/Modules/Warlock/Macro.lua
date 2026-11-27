@@ -42,23 +42,30 @@ function Macro.SpellFor(unit, state)
     if key then return ns.Plan.Spell({ key = key, level = level }) end
 end
 
--- The macro text for the current target and plan.
+-- The macro text for the current target and plan: your friendly target's buff first, then your armor
+-- when it's missing or running out, then the group's Top Up.
 function Macro.Body(state)
     local lines = { "#showtooltip" }
     local clauses = {}
     local forTarget = Macro.CastName(Macro.SpellFor("target", state))
     if forTarget then clauses[#clauses + 1] = "[@target,help,nodead] " .. forTarget end
-    local next = state and ns.Plan.TopUp(state.targets, (ns.db.topUpMinutes or 5) * 60)
-    local topUp = next and next.units[1] and Macro.CastName(ns.Plan.Spell(next))
-    if topUp then clauses[#clauses + 1] = "[@" .. next.units[1] .. "] " .. topUp end
+    local armor = state and state.armor
+    local armorName = armor and Macro.CastName(ns.Plan.Spell(armor))
+    if armorName and armor.remaining < ns.Plan.ARMOR_REFRESH then
+        clauses[#clauses + 1] = "[@player] " .. armorName
+    else
+        local next = state and ns.Plan.TopUp(state.targets, (ns.db.topUpMinutes or 5) * 60)
+        local topUp = next and next.units[1] and Macro.CastName(ns.Plan.Spell(next))
+        if topUp then clauses[#clauses + 1] = "[@" .. next.units[1] .. "] " .. topUp end
+    end
     if #clauses == 0 then
-        -- Nothing to cast: keep the button showing your first known buff.
-        local fallback
+        -- Nothing to cast: keep the button showing your armor (or your first known buff).
+        local fallback = armorName
         for _, b in ipairs(ns.BUFFS) do
             local rank = not fallback and ns.Engine.Rank(b.single, 99, ns.Group.IsKnown)
             if rank then fallback = Macro.CastName(rank[1]) end
         end
-        if fallback then clauses[1] = "[@target,help,nodead][@player] " .. fallback end
+        if fallback then clauses[1] = (armorName and "[@player] " or "[@target,help,nodead][@player] ") .. fallback end
     end
     if #clauses > 0 then lines[2] = "/cast " .. table.concat(clauses, "; ") end
     return table.concat(lines, "\n")

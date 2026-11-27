@@ -2,6 +2,12 @@
 
 All notable changes to **Nullgate's Buffs - Forever** are documented below.
 
+## [1.0.0-beta.5] - 2026-11-27
+
+### New
+
+- **Warlock module:** the smart macro (`/narmor macro`) now puts on your armor when it's missing or running out, as in Nullgate's Warlock Armors 1.0.0-beta.2.
+
 ## [1.0.0-beta.4] - 2026-11-27
 
 ### New
