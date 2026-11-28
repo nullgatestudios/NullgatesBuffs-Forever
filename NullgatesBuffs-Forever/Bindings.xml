@@ -17,4 +17,7 @@
     <Binding name="CLICK NullgatesTotemsImbue:MiddleButton"/>
     <Binding name="CLICK NullgatesPoisonsMainHand:MiddleButton"/>
     <Binding name="CLICK NullgatesPoisonsOffHand:MiddleButton"/>
+    <Binding name="CLICK NullgatesWarriorShoutsTopUp:MiddleButton"/>
+    <Binding name="CLICK NullgatesHunterAspectsTopUp:MiddleButton"/>
+    <Binding name="CLICK NullgatesHunterAspectsArmor:MiddleButton"/>
 </Bindings>

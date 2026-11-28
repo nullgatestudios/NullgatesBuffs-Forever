@@ -10,6 +10,8 @@ ns.Hub.MODULE_VERSIONS = {
     druid = { addon = "NullgatesDruidWild-Forever", version = "1.0.0-beta.1" },
     shaman = { addon = "NullgatesTotems-Forever", version = "1.0.0-beta.5" },
     rogue = { addon = "NullgatesPoisons-Forever", version = "1.0.0-beta.3" },
+    warrior = { addon = "NullgatesWarriorShouts-Forever", version = "1.0.0-beta.1" },
+    hunter = { addon = "NullgatesHunterAspects-Forever", version = "1.0.0-beta.1" },
 }
 
 ns.Hub.BINDINGS = {
@@ -30,4 +32,7 @@ ns.Hub.BINDINGS = {
     { "CLICK NullgatesTotemsImbue:MiddleButton", "CLICK NullgatesTotemsImbue:LeftButton" },
     { "CLICK NullgatesPoisonsMainHand:MiddleButton", "CLICK NullgatesPoisonsMainHand:LeftButton" },
     { "CLICK NullgatesPoisonsOffHand:MiddleButton", "CLICK NullgatesPoisonsOffHand:LeftButton" },
+    { "CLICK NullgatesWarriorShoutsTopUp:MiddleButton", "CLICK NullgatesWarriorShoutsTopUp:LeftButton" },
+    { "CLICK NullgatesHunterAspectsTopUp:MiddleButton", "CLICK NullgatesHunterAspectsTopUp:LeftButton" },
+    { "CLICK NullgatesHunterAspectsArmor:MiddleButton", "CLICK NullgatesHunterAspectsArmor:LeftButton" },
 }

@@ -34,6 +34,8 @@ MODULES = [
     ("druid", "Druid", "NullgatesDruidWild-Forever"),
     ("shaman", "Shaman", "NullgatesTotems-Forever"),
     ("rogue", "Rogue", "NullgatesPoisons-Forever"),
+    ("warrior", "Warrior", "NullgatesWarriorShouts-Forever"),
+    ("hunter", "Hunter", "NullgatesHunterAspects-Forever"),
 ]
 
 HEADER = re.compile(r"^local (\w+), ns = \.\.\.\s*$")

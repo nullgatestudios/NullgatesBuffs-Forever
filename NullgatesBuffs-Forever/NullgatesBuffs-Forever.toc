@@ -2,11 +2,11 @@
 ## Title: |cff00c0ffNullgate's Buffs|r - |cffffd100Forever|r
 ## Notes: Every class's buffs in one addon: the same modules as Nullgate's class addons, sharing their settings.
 ## Author: Nullgate Studios
-## Version: 1.0.0-beta.8
+## Version: 1.0.0-beta.9
 ## X-Curse-Project-ID: 1836093
 ## IconTexture: Interface\Icons\Spell_Holy_WordFortitude
-## SavedVariablesPerCharacter: NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB, NullgatesWarlockArmorsDB, NullgatesMageIntellectDB, NullgatesDruidWildDB, NullgatesTotemsDB, NullgatesPoisonsDB
-## OptionalDeps: NullgatesAddonConfig-Forever, NullgatesBlessings-Forever, NullgatesFortitude-Forever, NullgatesWarlockArmors-Forever, NullgatesMageIntellect-Forever, NullgatesDruidWild-Forever, NullgatesTotems-Forever, NullgatesPoisons-Forever
+## SavedVariablesPerCharacter: NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB, NullgatesWarlockArmorsDB, NullgatesMageIntellectDB, NullgatesDruidWildDB, NullgatesTotemsDB, NullgatesPoisonsDB, NullgatesWarriorShoutsDB, NullgatesHunterAspectsDB
+## OptionalDeps: NullgatesAddonConfig-Forever, NullgatesBlessings-Forever, NullgatesFortitude-Forever, NullgatesWarlockArmors-Forever, NullgatesMageIntellect-Forever, NullgatesDruidWild-Forever, NullgatesTotems-Forever, NullgatesPoisons-Forever, NullgatesWarriorShouts-Forever, NullgatesHunterAspects-Forever
 ## X-License: Restricted - Source Available (All Rights Reserved, No Derivatives)
 ## X-Website: https://github.com/nullgatestudios/NullgatesBuffs-Forever
 
@@ -161,6 +161,46 @@ Modules\Rogue\Buttons.lua
 Modules\Rogue\Options.lua
 Modules\Rogue\Check.lua
 Modules\Rogue\Core.lua
+Modules\Warrior\Locale.lua
+Modules\Warrior\Locales\deDE.lua
+Modules\Warrior\Locales\esES.lua
+Modules\Warrior\Locales\frFR.lua
+Modules\Warrior\Locales\itIT.lua
+Modules\Warrior\Locales\ptBR.lua
+Modules\Warrior\Locales\ruRU.lua
+Modules\Warrior\Locales\koKR.lua
+Modules\Warrior\Locales\zhCN.lua
+Modules\Warrior\Locales\zhTW.lua
+Modules\Warrior\Data\Buffs.lua
+Modules\Warrior\Engine.lua
+Modules\Warrior\Group.lua
+Modules\Warrior\Plan.lua
+Modules\Warrior\Macro.lua
+Modules\Warrior\Buttons.lua
+Modules\Warrior\PlanWindow.lua
+Modules\Warrior\Options.lua
+Modules\Warrior\Check.lua
+Modules\Warrior\Core.lua
+Modules\Hunter\Locale.lua
+Modules\Hunter\Locales\deDE.lua
+Modules\Hunter\Locales\esES.lua
+Modules\Hunter\Locales\frFR.lua
+Modules\Hunter\Locales\itIT.lua
+Modules\Hunter\Locales\ptBR.lua
+Modules\Hunter\Locales\ruRU.lua
+Modules\Hunter\Locales\koKR.lua
+Modules\Hunter\Locales\zhCN.lua
+Modules\Hunter\Locales\zhTW.lua
+Modules\Hunter\Data\Buffs.lua
+Modules\Hunter\Engine.lua
+Modules\Hunter\Group.lua
+Modules\Hunter\Plan.lua
+Modules\Hunter\Macro.lua
+Modules\Hunter\Buttons.lua
+Modules\Hunter\PlanWindow.lua
+Modules\Hunter\Options.lua
+Modules\Hunter\Check.lua
+Modules\Hunter\Core.lua
 # modules:end
 Check.lua
 Core.lua

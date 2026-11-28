@@ -21,6 +21,8 @@ Hub.MODULES = {
     { key = "druid", class = "DRUID", addon = "NullgatesDruidWild-Forever", name = "Nullgate's Druid Wild", db = "NullgatesDruidWildDB" },
     { key = "shaman", class = "SHAMAN", addon = "NullgatesTotems-Forever", name = "Nullgate's Totems", db = "NullgatesTotemsDB" },
     { key = "rogue", class = "ROGUE", addon = "NullgatesPoisons-Forever", name = "Nullgate's Poisons", db = "NullgatesPoisonsDB" },
+    { key = "warrior", class = "WARRIOR", addon = "NullgatesWarriorShouts-Forever", name = "Nullgate's Warrior Shouts", db = "NullgatesWarriorShoutsDB" },
+    { key = "hunter", class = "HUNTER", addon = "NullgatesHunterAspects-Forever", name = "Nullgate's Hunter Aspects", db = "NullgatesHunterAspectsDB" },
 }
 
 local function IsLoaded(addon)

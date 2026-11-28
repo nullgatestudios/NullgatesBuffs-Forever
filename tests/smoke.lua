@@ -41,6 +41,7 @@ local function Login(class, loaded, saved)
     frames, printed = {}, {}
     SlashCmdList, SLASH_NULLGATESBUFFS1, SLASH_NULLGATESBLESSINGS1, SLASH_NULLGATESFORTITUDE1, SLASH_NULLGATESWARLOCKARMORS1 = {}, nil, nil, nil, nil
     SLASH_NULLGATESMAGEINTELLECT1, SLASH_NULLGATESDRUIDWILD1, SLASH_NULLGATESTOTEMS1, SLASH_NULLGATESPOISONS1 = nil, nil, nil, nil
+    SLASH_NULLGATESWARRIORSHOUTS1, SLASH_NULLGATESHUNTERASPECTS1 = nil, nil
     NullgatesBuffsDB, NullgatesBlessingsDB, NullgatesFortitudeDB, NullgatesWarlockArmorsDB = nil, nil, nil, nil
     CreateFrame = NewFrame
     UIParent = NewFrame("Frame", "UIParent")
@@ -135,6 +136,10 @@ ns = Login("SHAMAN", {}, {})
 OK(ns.Hub.state.shaman == "active" and SLASH_NULLGATESTOTEMS1 ~= nil, "a shaman: the Totems module runs with its command")
 ns = Login("ROGUE", { ["NullgatesPoisons-Forever"] = true }, {})
 OK(ns.Hub.state.rogue == "standalone" and SLASH_NULLGATESPOISONS1 == nil, "a rogue with Poisons loaded: the module stays off")
+ns = Login("WARRIOR", {}, {})
+OK(ns.Hub.state.warrior == "active" and SLASH_NULLGATESWARRIORSHOUTS1 == "/nshout", "a warrior: the Warrior Shouts module runs with its /nshout command")
+ns = Login("HUNTER", {}, {})
+OK(ns.Hub.state.hunter == "active" and SLASH_NULLGATESHUNTERASPECTS1 == "/naspect", "a hunter: the Hunter Aspects module runs with its /naspect command")
 ns = Login("PALADIN", {}, { buffsBlessings = { locked = true, savedAt = 50 } })
 
 -- --- /nbuffs check and logout -------------------------------------------------------------

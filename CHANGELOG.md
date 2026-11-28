@@ -2,6 +2,15 @@
 
 All notable changes to **Nullgate's Buffs - Forever** are documented below.
 
+## [1.0.0-beta.9] - 2026-11-28
+
+### New
+
+- **Hunter module:** everything **Nullgate's Hunter Aspects** does: Trueshot Aura kept up on your group (one hunter per group) and your aspect, with a bar, Top Up and the smart macro. It's the same code as Hunter Aspects 1.0.0-beta.1.
+- If Nullgate's Hunter Aspects is installed and turned on, it runs and Buffs steps aside for that class, sharing its settings.
+- **Warrior module:** everything **Nullgate's Warrior Shouts** does: Battle Shout and Commanding Shout (new in Forever) kept up on your group and shared between the warriors in it, with a bar, Top Up and the smart macro. It's the same code as Warrior Shouts 1.0.0-beta.1.
+- If Nullgate's Warrior Shouts is installed and turned on, it runs and Buffs steps aside for that class, sharing its settings.
+
 ## [1.0.0-beta.8] - 2026-11-27
 
 ### New
