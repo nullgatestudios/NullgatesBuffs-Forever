@@ -2,6 +2,12 @@
 
 All notable changes to **Nullgate's Buffs - Forever** are documented below.
 
+## [1.0.0-beta.10] - 2026-11-29
+
+### New
+
+- **Paladin module: camp benefits count.** In WoW Forever the Lodestone, Mana Well and Fish Bowl stand in for Might, Wisdom and Kings, and the game won't let a player have both. When a player's camp benefit gives more than your best rank of that blessing, the plan gives them a different blessing. The bar, Top Up and the smart macro follow the plan. It's the same code as Blessings 1.0.0-beta.15.
+
 ## [1.0.0-beta.9] - 2026-11-28
 
 ### New

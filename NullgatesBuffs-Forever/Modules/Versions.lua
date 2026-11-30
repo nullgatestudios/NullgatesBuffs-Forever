@@ -3,7 +3,7 @@
 local _, ns = ...
 
 ns.Hub.MODULE_VERSIONS = {
-    paladin = { addon = "NullgatesBlessings-Forever", version = "1.0.0-beta.14" },
+    paladin = { addon = "NullgatesBlessings-Forever", version = "1.0.0-beta.15" },
     priest = { addon = "NullgatesFortitude-Forever", version = "1.0.0-beta.2" },
     warlock = { addon = "NullgatesWarlockArmors-Forever", version = "1.0.0-beta.2" },
     mage = { addon = "NullgatesMageIntellect-Forever", version = "1.0.0-beta.1" },
